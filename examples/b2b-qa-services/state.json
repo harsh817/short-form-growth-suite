@@ -1,0 +1,1691 @@
+{
+  "version": 1,
+  "mode": "simulation",
+  "batches": {
+    "first-reps": [
+      "R001",
+      "R002",
+      "R003"
+    ],
+    "batch-001": [
+      "V001",
+      "V002",
+      "V003",
+      "V004",
+      "V005",
+      "V006",
+      "V007",
+      "V008",
+      "V009",
+      "V010"
+    ],
+    "batch-002": [
+      "V011",
+      "V012",
+      "V013",
+      "V014",
+      "V015",
+      "V016",
+      "V017",
+      "V018",
+      "V019",
+      "V020"
+    ]
+  },
+  "tasks": [
+    {
+      "id": "setup",
+      "dependencies": [],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "channel.md": [
+          "Positioning",
+          "Audience",
+          "Outcome",
+          "Platform",
+          "Measurement",
+          "Resources"
+        ]
+      }
+    },
+    {
+      "id": "research",
+      "dependencies": [
+        "setup"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "research/summary.md": [
+          "Watchlist",
+          "References",
+          "Evidence limits"
+        ]
+      }
+    },
+    {
+      "id": "R001:creative",
+      "dependencies": [
+        "research"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/R001/brief.md": [
+          "Goal",
+          "Evidence",
+          "Creative choices",
+          "Hypothesis"
+        ],
+        "videos/R001/script.md": [
+          "Timeline",
+          "Payoff",
+          "CTA"
+        ],
+        "videos/R001/production.md": [
+          "Setup",
+          "Shot list",
+          "Edit direction"
+        ]
+      }
+    },
+    {
+      "id": "R001:recording",
+      "dependencies": [
+        "R001:creative"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/R001/production.md": [
+          "Footage"
+        ]
+      }
+    },
+    {
+      "id": "R001:edit",
+      "dependencies": [
+        "R001:recording"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/R001/production.md": [
+          "Export",
+          "Review"
+        ]
+      }
+    },
+    {
+      "id": "R002:creative",
+      "dependencies": [
+        "research"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/R002/brief.md": [
+          "Goal",
+          "Evidence",
+          "Creative choices",
+          "Hypothesis"
+        ],
+        "videos/R002/script.md": [
+          "Timeline",
+          "Payoff",
+          "CTA"
+        ],
+        "videos/R002/production.md": [
+          "Setup",
+          "Shot list",
+          "Edit direction"
+        ]
+      }
+    },
+    {
+      "id": "R002:recording",
+      "dependencies": [
+        "R002:creative"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/R002/production.md": [
+          "Footage"
+        ]
+      }
+    },
+    {
+      "id": "R002:edit",
+      "dependencies": [
+        "R002:recording"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/R002/production.md": [
+          "Export",
+          "Review"
+        ]
+      }
+    },
+    {
+      "id": "R003:creative",
+      "dependencies": [
+        "research"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/R003/brief.md": [
+          "Goal",
+          "Evidence",
+          "Creative choices",
+          "Hypothesis"
+        ],
+        "videos/R003/script.md": [
+          "Timeline",
+          "Payoff",
+          "CTA"
+        ],
+        "videos/R003/production.md": [
+          "Setup",
+          "Shot list",
+          "Edit direction"
+        ]
+      }
+    },
+    {
+      "id": "R003:recording",
+      "dependencies": [
+        "R003:creative"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/R003/production.md": [
+          "Footage"
+        ]
+      }
+    },
+    {
+      "id": "R003:edit",
+      "dependencies": [
+        "R003:recording"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/R003/production.md": [
+          "Export",
+          "Review"
+        ]
+      }
+    },
+    {
+      "id": "first-reps:reflect",
+      "dependencies": [
+        "R001:edit",
+        "R002:edit",
+        "R003:edit"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "research/first-reps.md": [
+          "Three reps",
+          "Changes for batch one"
+        ]
+      }
+    },
+    {
+      "id": "batch-001:plan",
+      "dependencies": [
+        "first-reps:reflect"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "batches/batch-001/plan.md": [
+          "Objective",
+          "Pillars",
+          "Slots",
+          "Measurement"
+        ]
+      }
+    },
+    {
+      "id": "V001:creative",
+      "dependencies": [
+        "batch-001:plan"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V001/brief.md": [
+          "Goal",
+          "Evidence",
+          "Creative choices",
+          "Hypothesis"
+        ],
+        "videos/V001/script.md": [
+          "Timeline",
+          "Payoff",
+          "CTA"
+        ],
+        "videos/V001/production.md": [
+          "Setup",
+          "Shot list",
+          "Edit direction"
+        ]
+      }
+    },
+    {
+      "id": "V001:recording",
+      "dependencies": [
+        "V001:creative"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V001/production.md": [
+          "Footage"
+        ]
+      }
+    },
+    {
+      "id": "V001:edit",
+      "dependencies": [
+        "V001:recording"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V001/production.md": [
+          "Export",
+          "Review"
+        ]
+      }
+    },
+    {
+      "id": "V001:publish",
+      "dependencies": [
+        "V001:edit"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V001/publish.md": [
+          "Package",
+          "Destination",
+          "Published"
+        ]
+      }
+    },
+    {
+      "id": "V002:creative",
+      "dependencies": [
+        "batch-001:plan"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V002/brief.md": [
+          "Goal",
+          "Evidence",
+          "Creative choices",
+          "Hypothesis"
+        ],
+        "videos/V002/script.md": [
+          "Timeline",
+          "Payoff",
+          "CTA"
+        ],
+        "videos/V002/production.md": [
+          "Setup",
+          "Shot list",
+          "Edit direction"
+        ]
+      }
+    },
+    {
+      "id": "V002:recording",
+      "dependencies": [
+        "V002:creative"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V002/production.md": [
+          "Footage"
+        ]
+      }
+    },
+    {
+      "id": "V002:edit",
+      "dependencies": [
+        "V002:recording"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V002/production.md": [
+          "Export",
+          "Review"
+        ]
+      }
+    },
+    {
+      "id": "V002:publish",
+      "dependencies": [
+        "V002:edit"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V002/publish.md": [
+          "Package",
+          "Destination",
+          "Published"
+        ]
+      }
+    },
+    {
+      "id": "V003:creative",
+      "dependencies": [
+        "batch-001:plan"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V003/brief.md": [
+          "Goal",
+          "Evidence",
+          "Creative choices",
+          "Hypothesis"
+        ],
+        "videos/V003/script.md": [
+          "Timeline",
+          "Payoff",
+          "CTA"
+        ],
+        "videos/V003/production.md": [
+          "Setup",
+          "Shot list",
+          "Edit direction"
+        ]
+      }
+    },
+    {
+      "id": "V003:recording",
+      "dependencies": [
+        "V003:creative"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V003/production.md": [
+          "Footage"
+        ]
+      }
+    },
+    {
+      "id": "V003:edit",
+      "dependencies": [
+        "V003:recording"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V003/production.md": [
+          "Export",
+          "Review"
+        ]
+      }
+    },
+    {
+      "id": "V003:publish",
+      "dependencies": [
+        "V003:edit"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V003/publish.md": [
+          "Package",
+          "Destination",
+          "Published"
+        ]
+      }
+    },
+    {
+      "id": "V004:creative",
+      "dependencies": [
+        "batch-001:plan"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V004/brief.md": [
+          "Goal",
+          "Evidence",
+          "Creative choices",
+          "Hypothesis"
+        ],
+        "videos/V004/script.md": [
+          "Timeline",
+          "Payoff",
+          "CTA"
+        ],
+        "videos/V004/production.md": [
+          "Setup",
+          "Shot list",
+          "Edit direction"
+        ]
+      }
+    },
+    {
+      "id": "V004:recording",
+      "dependencies": [
+        "V004:creative"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V004/production.md": [
+          "Footage"
+        ]
+      }
+    },
+    {
+      "id": "V004:edit",
+      "dependencies": [
+        "V004:recording"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V004/production.md": [
+          "Export",
+          "Review"
+        ]
+      }
+    },
+    {
+      "id": "V004:publish",
+      "dependencies": [
+        "V004:edit"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V004/publish.md": [
+          "Package",
+          "Destination",
+          "Published"
+        ]
+      }
+    },
+    {
+      "id": "V005:creative",
+      "dependencies": [
+        "batch-001:plan"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V005/brief.md": [
+          "Goal",
+          "Evidence",
+          "Creative choices",
+          "Hypothesis"
+        ],
+        "videos/V005/script.md": [
+          "Timeline",
+          "Payoff",
+          "CTA"
+        ],
+        "videos/V005/production.md": [
+          "Setup",
+          "Shot list",
+          "Edit direction"
+        ]
+      }
+    },
+    {
+      "id": "V005:recording",
+      "dependencies": [
+        "V005:creative"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V005/production.md": [
+          "Footage"
+        ]
+      }
+    },
+    {
+      "id": "V005:edit",
+      "dependencies": [
+        "V005:recording"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V005/production.md": [
+          "Export",
+          "Review"
+        ]
+      }
+    },
+    {
+      "id": "V005:publish",
+      "dependencies": [
+        "V005:edit"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V005/publish.md": [
+          "Package",
+          "Destination",
+          "Published"
+        ]
+      }
+    },
+    {
+      "id": "V006:creative",
+      "dependencies": [
+        "batch-001:plan"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V006/brief.md": [
+          "Goal",
+          "Evidence",
+          "Creative choices",
+          "Hypothesis"
+        ],
+        "videos/V006/script.md": [
+          "Timeline",
+          "Payoff",
+          "CTA"
+        ],
+        "videos/V006/production.md": [
+          "Setup",
+          "Shot list",
+          "Edit direction"
+        ]
+      }
+    },
+    {
+      "id": "V006:recording",
+      "dependencies": [
+        "V006:creative"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V006/production.md": [
+          "Footage"
+        ]
+      }
+    },
+    {
+      "id": "V006:edit",
+      "dependencies": [
+        "V006:recording"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V006/production.md": [
+          "Export",
+          "Review"
+        ]
+      }
+    },
+    {
+      "id": "V006:publish",
+      "dependencies": [
+        "V006:edit"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V006/publish.md": [
+          "Package",
+          "Destination",
+          "Published"
+        ]
+      }
+    },
+    {
+      "id": "V007:creative",
+      "dependencies": [
+        "batch-001:plan"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V007/brief.md": [
+          "Goal",
+          "Evidence",
+          "Creative choices",
+          "Hypothesis"
+        ],
+        "videos/V007/script.md": [
+          "Timeline",
+          "Payoff",
+          "CTA"
+        ],
+        "videos/V007/production.md": [
+          "Setup",
+          "Shot list",
+          "Edit direction"
+        ]
+      }
+    },
+    {
+      "id": "V007:recording",
+      "dependencies": [
+        "V007:creative"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V007/production.md": [
+          "Footage"
+        ]
+      }
+    },
+    {
+      "id": "V007:edit",
+      "dependencies": [
+        "V007:recording"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V007/production.md": [
+          "Export",
+          "Review"
+        ]
+      }
+    },
+    {
+      "id": "V007:publish",
+      "dependencies": [
+        "V007:edit"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V007/publish.md": [
+          "Package",
+          "Destination",
+          "Published"
+        ]
+      }
+    },
+    {
+      "id": "V008:creative",
+      "dependencies": [
+        "batch-001:plan"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V008/brief.md": [
+          "Goal",
+          "Evidence",
+          "Creative choices",
+          "Hypothesis"
+        ],
+        "videos/V008/script.md": [
+          "Timeline",
+          "Payoff",
+          "CTA"
+        ],
+        "videos/V008/production.md": [
+          "Setup",
+          "Shot list",
+          "Edit direction"
+        ]
+      }
+    },
+    {
+      "id": "V008:recording",
+      "dependencies": [
+        "V008:creative"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V008/production.md": [
+          "Footage"
+        ]
+      }
+    },
+    {
+      "id": "V008:edit",
+      "dependencies": [
+        "V008:recording"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V008/production.md": [
+          "Export",
+          "Review"
+        ]
+      }
+    },
+    {
+      "id": "V008:publish",
+      "dependencies": [
+        "V008:edit"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V008/publish.md": [
+          "Package",
+          "Destination",
+          "Published"
+        ]
+      }
+    },
+    {
+      "id": "V009:creative",
+      "dependencies": [
+        "batch-001:plan"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V009/brief.md": [
+          "Goal",
+          "Evidence",
+          "Creative choices",
+          "Hypothesis"
+        ],
+        "videos/V009/script.md": [
+          "Timeline",
+          "Payoff",
+          "CTA"
+        ],
+        "videos/V009/production.md": [
+          "Setup",
+          "Shot list",
+          "Edit direction"
+        ]
+      }
+    },
+    {
+      "id": "V009:recording",
+      "dependencies": [
+        "V009:creative"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V009/production.md": [
+          "Footage"
+        ]
+      }
+    },
+    {
+      "id": "V009:edit",
+      "dependencies": [
+        "V009:recording"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V009/production.md": [
+          "Export",
+          "Review"
+        ]
+      }
+    },
+    {
+      "id": "V009:publish",
+      "dependencies": [
+        "V009:edit"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V009/publish.md": [
+          "Package",
+          "Destination",
+          "Published"
+        ]
+      }
+    },
+    {
+      "id": "V010:creative",
+      "dependencies": [
+        "batch-001:plan"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V010/brief.md": [
+          "Goal",
+          "Evidence",
+          "Creative choices",
+          "Hypothesis"
+        ],
+        "videos/V010/script.md": [
+          "Timeline",
+          "Payoff",
+          "CTA"
+        ],
+        "videos/V010/production.md": [
+          "Setup",
+          "Shot list",
+          "Edit direction"
+        ]
+      }
+    },
+    {
+      "id": "V010:recording",
+      "dependencies": [
+        "V010:creative"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V010/production.md": [
+          "Footage"
+        ]
+      }
+    },
+    {
+      "id": "V010:edit",
+      "dependencies": [
+        "V010:recording"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V010/production.md": [
+          "Export",
+          "Review"
+        ]
+      }
+    },
+    {
+      "id": "V010:publish",
+      "dependencies": [
+        "V010:edit"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "videos/V010/publish.md": [
+          "Package",
+          "Destination",
+          "Published"
+        ]
+      }
+    },
+    {
+      "id": "batch-001:review",
+      "dependencies": [
+        "V001:publish",
+        "V002:publish",
+        "V003:publish",
+        "V004:publish",
+        "V005:publish",
+        "V006:publish",
+        "V007:publish",
+        "V008:publish",
+        "V009:publish",
+        "V010:publish"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "batches/batch-001/review.md": [
+          "Cohort",
+          "Score",
+          "Interpretation",
+          "Next batch"
+        ],
+        "learnings/patterns.md": [
+          "batch-001"
+        ]
+      }
+    },
+    {
+      "id": "batch-002:plan",
+      "dependencies": [
+        "batch-001:review"
+      ],
+      "status": "done",
+      "note": "",
+      "outputs": {
+        "batches/batch-002/plan.md": [
+          "Objective",
+          "Pillars",
+          "Slots",
+          "Measurement"
+        ]
+      }
+    },
+    {
+      "id": "V011:creative",
+      "dependencies": [
+        "batch-002:plan"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V011/brief.md": [
+          "Goal",
+          "Evidence",
+          "Creative choices",
+          "Hypothesis"
+        ],
+        "videos/V011/script.md": [
+          "Timeline",
+          "Payoff",
+          "CTA"
+        ],
+        "videos/V011/production.md": [
+          "Setup",
+          "Shot list",
+          "Edit direction"
+        ]
+      }
+    },
+    {
+      "id": "V011:recording",
+      "dependencies": [
+        "V011:creative"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V011/production.md": [
+          "Footage"
+        ]
+      }
+    },
+    {
+      "id": "V011:edit",
+      "dependencies": [
+        "V011:recording"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V011/production.md": [
+          "Export",
+          "Review"
+        ]
+      }
+    },
+    {
+      "id": "V011:publish",
+      "dependencies": [
+        "V011:edit"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V011/publish.md": [
+          "Package",
+          "Destination",
+          "Published"
+        ]
+      }
+    },
+    {
+      "id": "V012:creative",
+      "dependencies": [
+        "batch-002:plan"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V012/brief.md": [
+          "Goal",
+          "Evidence",
+          "Creative choices",
+          "Hypothesis"
+        ],
+        "videos/V012/script.md": [
+          "Timeline",
+          "Payoff",
+          "CTA"
+        ],
+        "videos/V012/production.md": [
+          "Setup",
+          "Shot list",
+          "Edit direction"
+        ]
+      }
+    },
+    {
+      "id": "V012:recording",
+      "dependencies": [
+        "V012:creative"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V012/production.md": [
+          "Footage"
+        ]
+      }
+    },
+    {
+      "id": "V012:edit",
+      "dependencies": [
+        "V012:recording"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V012/production.md": [
+          "Export",
+          "Review"
+        ]
+      }
+    },
+    {
+      "id": "V012:publish",
+      "dependencies": [
+        "V012:edit"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V012/publish.md": [
+          "Package",
+          "Destination",
+          "Published"
+        ]
+      }
+    },
+    {
+      "id": "V013:creative",
+      "dependencies": [
+        "batch-002:plan"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V013/brief.md": [
+          "Goal",
+          "Evidence",
+          "Creative choices",
+          "Hypothesis"
+        ],
+        "videos/V013/script.md": [
+          "Timeline",
+          "Payoff",
+          "CTA"
+        ],
+        "videos/V013/production.md": [
+          "Setup",
+          "Shot list",
+          "Edit direction"
+        ]
+      }
+    },
+    {
+      "id": "V013:recording",
+      "dependencies": [
+        "V013:creative"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V013/production.md": [
+          "Footage"
+        ]
+      }
+    },
+    {
+      "id": "V013:edit",
+      "dependencies": [
+        "V013:recording"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V013/production.md": [
+          "Export",
+          "Review"
+        ]
+      }
+    },
+    {
+      "id": "V013:publish",
+      "dependencies": [
+        "V013:edit"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V013/publish.md": [
+          "Package",
+          "Destination",
+          "Published"
+        ]
+      }
+    },
+    {
+      "id": "V014:creative",
+      "dependencies": [
+        "batch-002:plan"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V014/brief.md": [
+          "Goal",
+          "Evidence",
+          "Creative choices",
+          "Hypothesis"
+        ],
+        "videos/V014/script.md": [
+          "Timeline",
+          "Payoff",
+          "CTA"
+        ],
+        "videos/V014/production.md": [
+          "Setup",
+          "Shot list",
+          "Edit direction"
+        ]
+      }
+    },
+    {
+      "id": "V014:recording",
+      "dependencies": [
+        "V014:creative"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V014/production.md": [
+          "Footage"
+        ]
+      }
+    },
+    {
+      "id": "V014:edit",
+      "dependencies": [
+        "V014:recording"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V014/production.md": [
+          "Export",
+          "Review"
+        ]
+      }
+    },
+    {
+      "id": "V014:publish",
+      "dependencies": [
+        "V014:edit"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V014/publish.md": [
+          "Package",
+          "Destination",
+          "Published"
+        ]
+      }
+    },
+    {
+      "id": "V015:creative",
+      "dependencies": [
+        "batch-002:plan"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V015/brief.md": [
+          "Goal",
+          "Evidence",
+          "Creative choices",
+          "Hypothesis"
+        ],
+        "videos/V015/script.md": [
+          "Timeline",
+          "Payoff",
+          "CTA"
+        ],
+        "videos/V015/production.md": [
+          "Setup",
+          "Shot list",
+          "Edit direction"
+        ]
+      }
+    },
+    {
+      "id": "V015:recording",
+      "dependencies": [
+        "V015:creative"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V015/production.md": [
+          "Footage"
+        ]
+      }
+    },
+    {
+      "id": "V015:edit",
+      "dependencies": [
+        "V015:recording"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V015/production.md": [
+          "Export",
+          "Review"
+        ]
+      }
+    },
+    {
+      "id": "V015:publish",
+      "dependencies": [
+        "V015:edit"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V015/publish.md": [
+          "Package",
+          "Destination",
+          "Published"
+        ]
+      }
+    },
+    {
+      "id": "V016:creative",
+      "dependencies": [
+        "batch-002:plan"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V016/brief.md": [
+          "Goal",
+          "Evidence",
+          "Creative choices",
+          "Hypothesis"
+        ],
+        "videos/V016/script.md": [
+          "Timeline",
+          "Payoff",
+          "CTA"
+        ],
+        "videos/V016/production.md": [
+          "Setup",
+          "Shot list",
+          "Edit direction"
+        ]
+      }
+    },
+    {
+      "id": "V016:recording",
+      "dependencies": [
+        "V016:creative"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V016/production.md": [
+          "Footage"
+        ]
+      }
+    },
+    {
+      "id": "V016:edit",
+      "dependencies": [
+        "V016:recording"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V016/production.md": [
+          "Export",
+          "Review"
+        ]
+      }
+    },
+    {
+      "id": "V016:publish",
+      "dependencies": [
+        "V016:edit"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V016/publish.md": [
+          "Package",
+          "Destination",
+          "Published"
+        ]
+      }
+    },
+    {
+      "id": "V017:creative",
+      "dependencies": [
+        "batch-002:plan"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V017/brief.md": [
+          "Goal",
+          "Evidence",
+          "Creative choices",
+          "Hypothesis"
+        ],
+        "videos/V017/script.md": [
+          "Timeline",
+          "Payoff",
+          "CTA"
+        ],
+        "videos/V017/production.md": [
+          "Setup",
+          "Shot list",
+          "Edit direction"
+        ]
+      }
+    },
+    {
+      "id": "V017:recording",
+      "dependencies": [
+        "V017:creative"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V017/production.md": [
+          "Footage"
+        ]
+      }
+    },
+    {
+      "id": "V017:edit",
+      "dependencies": [
+        "V017:recording"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V017/production.md": [
+          "Export",
+          "Review"
+        ]
+      }
+    },
+    {
+      "id": "V017:publish",
+      "dependencies": [
+        "V017:edit"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V017/publish.md": [
+          "Package",
+          "Destination",
+          "Published"
+        ]
+      }
+    },
+    {
+      "id": "V018:creative",
+      "dependencies": [
+        "batch-002:plan"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V018/brief.md": [
+          "Goal",
+          "Evidence",
+          "Creative choices",
+          "Hypothesis"
+        ],
+        "videos/V018/script.md": [
+          "Timeline",
+          "Payoff",
+          "CTA"
+        ],
+        "videos/V018/production.md": [
+          "Setup",
+          "Shot list",
+          "Edit direction"
+        ]
+      }
+    },
+    {
+      "id": "V018:recording",
+      "dependencies": [
+        "V018:creative"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V018/production.md": [
+          "Footage"
+        ]
+      }
+    },
+    {
+      "id": "V018:edit",
+      "dependencies": [
+        "V018:recording"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V018/production.md": [
+          "Export",
+          "Review"
+        ]
+      }
+    },
+    {
+      "id": "V018:publish",
+      "dependencies": [
+        "V018:edit"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V018/publish.md": [
+          "Package",
+          "Destination",
+          "Published"
+        ]
+      }
+    },
+    {
+      "id": "V019:creative",
+      "dependencies": [
+        "batch-002:plan"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V019/brief.md": [
+          "Goal",
+          "Evidence",
+          "Creative choices",
+          "Hypothesis"
+        ],
+        "videos/V019/script.md": [
+          "Timeline",
+          "Payoff",
+          "CTA"
+        ],
+        "videos/V019/production.md": [
+          "Setup",
+          "Shot list",
+          "Edit direction"
+        ]
+      }
+    },
+    {
+      "id": "V019:recording",
+      "dependencies": [
+        "V019:creative"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V019/production.md": [
+          "Footage"
+        ]
+      }
+    },
+    {
+      "id": "V019:edit",
+      "dependencies": [
+        "V019:recording"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V019/production.md": [
+          "Export",
+          "Review"
+        ]
+      }
+    },
+    {
+      "id": "V019:publish",
+      "dependencies": [
+        "V019:edit"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V019/publish.md": [
+          "Package",
+          "Destination",
+          "Published"
+        ]
+      }
+    },
+    {
+      "id": "V020:creative",
+      "dependencies": [
+        "batch-002:plan"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V020/brief.md": [
+          "Goal",
+          "Evidence",
+          "Creative choices",
+          "Hypothesis"
+        ],
+        "videos/V020/script.md": [
+          "Timeline",
+          "Payoff",
+          "CTA"
+        ],
+        "videos/V020/production.md": [
+          "Setup",
+          "Shot list",
+          "Edit direction"
+        ]
+      }
+    },
+    {
+      "id": "V020:recording",
+      "dependencies": [
+        "V020:creative"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V020/production.md": [
+          "Footage"
+        ]
+      }
+    },
+    {
+      "id": "V020:edit",
+      "dependencies": [
+        "V020:recording"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V020/production.md": [
+          "Export",
+          "Review"
+        ]
+      }
+    },
+    {
+      "id": "V020:publish",
+      "dependencies": [
+        "V020:edit"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "videos/V020/publish.md": [
+          "Package",
+          "Destination",
+          "Published"
+        ]
+      }
+    },
+    {
+      "id": "batch-002:review",
+      "dependencies": [
+        "V011:publish",
+        "V012:publish",
+        "V013:publish",
+        "V014:publish",
+        "V015:publish",
+        "V016:publish",
+        "V017:publish",
+        "V018:publish",
+        "V019:publish",
+        "V020:publish"
+      ],
+      "status": "open",
+      "note": "",
+      "outputs": {
+        "batches/batch-002/review.md": [
+          "Cohort",
+          "Score",
+          "Interpretation",
+          "Next batch"
+        ],
+        "learnings/patterns.md": [
+          "batch-002"
+        ]
+      }
+    }
+  ]
+}

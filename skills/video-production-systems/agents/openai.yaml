@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Production Systems"
+  short_description: "Plan video batches and clear editor handoffs."
+  default_prompt: "Use $video-production-systems to plan my cooking channel’s next batch from recent results and team capacity. Show which reps fit, who owns them, and what result earns more slots."

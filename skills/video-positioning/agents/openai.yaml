@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Positioning"
+  short_description: "Define a short-form audience, promise, and goal."
+  default_prompt: "Use $video-positioning to turn what I do and what I want to achieve into a short-form channel brief ready for research."

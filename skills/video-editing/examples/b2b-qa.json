@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "kind": "editing",
+  "subject_id": "V004",
+  "mode": "simulation",
+  "status": "ready",
+  "mode_of_work": "Edit brief; no playable cut supplied",
+  "changes": [
+    "Target 0–5 s: fill frame with API tile and blank ledger cell",
+    "Target 14–25 s: hold completed assertion long enough to read"
+  ],
+  "asset_state": "Await approved portrait takes and synthetic proof card",
+  "acceptance": "A phone viewer can read evidence, understand speech, and identify the corrective check"
+}

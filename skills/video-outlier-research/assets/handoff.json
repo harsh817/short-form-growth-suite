@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "kind": "outlier-research",
+  "subject_id": "",
+  "mode": "live",
+  "status": "draft",
+  "next_action": "",
+  "cohort": "",
+  "observation": "",
+  "baseline": "",
+  "pattern": "",
+  "evidence_limit": ""
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Editing"
+  short_description: "Plan, review, or verify a short-form video edit."
+  default_prompt: "Use $video-editing for my short. I will share the takeaway, available clips and pending pickups, and any cut or export requirements."

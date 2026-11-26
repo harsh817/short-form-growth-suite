@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "kind": "growth",
+  "subject_id": "qa-services",
+  "mode": "simulation",
+  "status": "ready",
+  "bottleneck": "Hypothesis: profile promise is vague despite qualified profile visits",
+  "hypothesis": "A clear recurring QA series promise raises follows per profile visit",
+  "change": "Replace generic bio line with Weekly release handoff teardowns",
+  "controls": "Same topics, schedule and destination",
+  "measure": "Follows per profile visit at a consistent measurement window; compare matched periods"
+}

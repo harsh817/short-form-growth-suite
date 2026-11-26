@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "kind": "outlier-research",
+  "subject_id": "qa-services",
+  "mode": "simulation",
+  "status": "ready",
+  "cohort": "Five synthetic seven-day posts by the same fixture creator on LinkedIn",
+  "observation": "Fixture T01 received 6,500 views at the same age",
+  "baseline": "700, 850, 1,000, 1,050, 1,300; median 1,000",
+  "pattern": "Place the missing downstream result in the opening frame",
+  "evidence_limit": "Simulated 6.5× ratio. No claim about live LinkedIn"
+}

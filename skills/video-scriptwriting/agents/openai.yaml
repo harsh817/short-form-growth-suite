@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Scriptwriting"
+  short_description: "Write timed scripts that deliver the opening promise."
+  default_prompt: "Use $video-scriptwriting for my short. Here is my viewer, premise, approved opening if any, and what I can show. Choose a benchmark and return the four-part script package."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Ideas"
+  short_description: "Develop short-form premises with proof."
+  default_prompt: "Use $video-ideas to choose a premise for parents taking indoor action photos. I can show two photos of the same moving toy taken in different lighting. Build the idea handoff and say what the photos support."

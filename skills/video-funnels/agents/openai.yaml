@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Funnels"
+  short_description: "Choose and verify a video's conversion path."
+  default_prompt: "Use $video-funnels on this video payoff and offer. Give me one CTA and path, how to measure it, and the checks needed before sending traffic."

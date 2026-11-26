@@ -4,7 +4,14 @@ Use `$short-form-growth` to start or resume a channel, route video work to 13 st
 
 ## Install
 
-Open a terminal in the suite folder containing `scripts/bundle.py`. Use Python 3.11 or later.
+Use Git with access to the private repository and Python 3.11 or later. Clone the suite and run the install command from the cloned folder.
+
+```sh
+git clone https://github.com/harsh817/short-form-growth-suite.git
+cd short-form-growth-suite
+```
+
+The install command installs all 14 skills.
 
 **Windows PowerShell**
 
@@ -19,7 +26,7 @@ python scripts/bundle.py "$codexSkills"
 python3 scripts/bundle.py "${CODEX_HOME:-$HOME/.codex}/skills"
 ```
 
-Add `--skill video-hooks` to either command to install just that specialist. Rerun the same command to upgrade. The installer reports conflicts with local edits before replacing files. If it reports an unmanaged earlier coordinator, add `--adopt-coordinator-from "<unchanged-earlier-source>"`.
+Add `--skill video-hooks` to either command to install just that specialist. To upgrade, run `git pull --ff-only` in the clone and rerun the install command. The installer reports conflicts with local edits before replacing files. If it reports an unmanaged earlier coordinator, add `--adopt-coordinator-from "<unchanged-earlier-source>"`.
 
 Open Codex and run `$short-form-growth check-setup`. Planning and writing need no media tools. For local frame extraction and file inspection, make FFmpeg and FFprobe available on PATH. Full video audits need playable video and audio. Scheduling and publishing require authorized platform access.
 

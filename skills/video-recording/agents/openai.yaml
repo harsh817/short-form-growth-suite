@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Recording"
+  short_description: "Plan essential shots or review raw footage."
+  default_prompt: "Use $video-recording to make a shoot plan or review my raw takes. Here are the script, setup, time limit, and any clips I can share."

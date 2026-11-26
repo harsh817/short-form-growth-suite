@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "kind": "scriptwriting",
+  "subject_id": "V004",
+  "mode": "simulation",
+  "status": "ready",
+  "idea_id": "I004-01",
+  "hook_id": "H004-01",
+  "timeline": [
+    "0–5 s: The refund test passed. In this mock flow, the ledger is still blank. Show the success tile and blank row; text: Green test. Missing ledger entry.",
+    "5–14 s: This test ends at the API response. Finance reads the ledger. Trace the arrow to the blank row on proof-refund-card.",
+    "14–25 s: Add an assertion for the refund ID and amount in the ledger, within the timing you agreed. Add both fields to the mock card.",
+    "25–33 s: Use the release handoff checklist to map one boundary before your next review. Hold the completed proof."
+  ],
+  "payoff": "Add the ledger-side assertion for refund ID and amount within the agreed window",
+  "cta": "Use the release handoff checklist to map one boundary",
+  "evidence_ids": [
+    "proof-refund-card"
+  ],
+  "spoken_hook": "The refund test passed. In this mock flow, the ledger is still blank."
+}

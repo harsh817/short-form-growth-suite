@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Publishing"
+  short_description: "Prepare a post and verify its publishing state."
+  default_prompt: "Use $video-publishing for this short. I will share the export, intended account, and any viewer action. Return the package and the status supported by the evidence."

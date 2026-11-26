@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "kind": "hooks",
+  "subject_id": "",
+  "mode": "live",
+  "status": "draft",
+  "next_action": "",
+  "idea_id": "",
+  "hook_id": "",
+  "spoken_hook": "",
+  "visual_hook": "",
+  "text_hook": "",
+  "promise": "",
+  "proof_use": "",
+  "evidence_ids": []
+}

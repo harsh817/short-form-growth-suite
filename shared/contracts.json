@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "contracts": {
+    "positioning": {
+      "fields": {
+        "audience": "string",
+        "trigger": "string",
+        "positioning": "string",
+        "primary_metric": "string",
+        "platform_hypothesis": "string"
+      }
+    },
+    "outlier-research": {
+      "fields": {
+        "cohort": "string",
+        "observation": "string",
+        "baseline": "string",
+        "pattern": "string",
+        "evidence_limit": "string"
+      }
+    },
+    "formats": {
+      "fields": {
+        "format": "string",
+        "viewer_job": "string",
+        "beat_order": "list",
+        "treatment": "string",
+        "tradeoff": "string"
+      }
+    },
+    "ideas": {
+      "fields": {
+        "idea_id": "string",
+        "audience": "string",
+        "topic": "string",
+        "premise": "string",
+        "substance": "string",
+        "payoff": "string",
+        "evidence_ids": "list",
+        "proof_notes": "list"
+      },
+      "unique": [
+        "evidence_ids"
+      ]
+    },
+    "hooks": {
+      "fields": {
+        "idea_id": "string",
+        "hook_id": "string",
+        "spoken_hook": "string",
+        "visual_hook": "string",
+        "text_hook": "string",
+        "promise": "string",
+        "proof_use": "string",
+        "evidence_ids": "list"
+      },
+      "unique": [
+        "evidence_ids"
+      ],
+      "upstream": {
+        "ideas": {
+          "match": [
+            "idea_id"
+          ],
+          "subset": [
+            "evidence_ids"
+          ]
+        }
+      }
+    },
+    "scriptwriting": {
+      "fields": {
+        "idea_id": "string",
+        "hook_id": "string",
+        "timeline": "list",
+        "payoff": "string",
+        "cta": "string",
+        "evidence_ids": "list",
+        "spoken_hook": "string"
+      },
+      "unique": [
+        "evidence_ids"
+      ],
+      "opening_in_timeline": true,
+      "upstream": {
+        "ideas": {
+          "match": [
+            "idea_id"
+          ],
+          "subset": [
+            "evidence_ids"
+          ]
+        },
+        "hooks": {
+          "match": [
+            "idea_id",
+            "hook_id",
+            "spoken_hook"
+          ],
+          "cover": [
+            "evidence_ids"
+          ]
+        }
+      }
+    },
+    "recording": {
+      "fields": {
+        "setup": "string",
+        "shots": "list",
+        "footage_status": "string",
+        "review": "string"
+      }
+    },
+    "editing": {
+      "fields": {
+        "mode_of_work": "string",
+        "changes": "list",
+        "asset_state": "string",
+        "acceptance": "string"
+      }
+    },
+    "publishing": {
+      "fields": {
+        "platform": "string",
+        "caption": "string",
+        "cover": "string",
+        "destination_status": "string",
+        "publication_status": "string"
+      }
+    },
+    "analytics": {
+      "fields": {
+        "cohort": "string",
+        "score": "string",
+        "interpretation": "string",
+        "next_test": "string",
+        "limits": "string"
+      }
+    },
+    "growth": {
+      "fields": {
+        "bottleneck": "string",
+        "hypothesis": "string",
+        "change": "string",
+        "controls": "string",
+        "measure": "string"
+      }
+    },
+    "funnels": {
+      "fields": {
+        "viewer_need": "string",
+        "offer": "string",
+        "path": "list",
+        "attribution": "string",
+        "launch_check": "string"
+      }
+    },
+    "production-systems": {
+      "fields": {
+        "objective": "string",
+        "slots_or_assignments": "list",
+        "dependencies": "string",
+        "measurement": "string",
+        "acceptance": "string"
+      }
+    }
+  }
+}

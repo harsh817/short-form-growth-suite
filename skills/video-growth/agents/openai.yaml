@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Growth"
+  short_description: "Choose a focused audience growth experiment."
+  default_prompt: "Use $video-growth on my channel. Here are the goal, available results, and current profile. Diagnose the slowdown and give me one test or measurement."

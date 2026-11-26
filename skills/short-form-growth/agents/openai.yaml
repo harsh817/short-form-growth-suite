@@ -1,0 +1,4 @@
+interface:
+  display_name: "Short-form Growth"
+  short_description: "Start or resume a short-form channel and verify its handoffs."
+  default_prompt: "Use $short-form-growth. Read my project and tell me which task advances my current channel goal. Complete the handoff if the current inputs are ready."

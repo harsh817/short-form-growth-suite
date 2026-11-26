@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "kind": "funnels",
+  "subject_id": "qa-services",
+  "mode": "simulation",
+  "status": "ready",
+  "viewer_need": "Map the downstream assertion for one release handoff",
+  "offer": "A one-page release handoff checklist with a worked synthetic refund example",
+  "path": [
+    "Video",
+    "Verified checklist landing page",
+    "Permission-based delivery",
+    "Optional diagnostic call"
+  ],
+  "attribution": "Video ID V004; capture qualified sign-ups and separately track booked calls",
+  "launch_check": "Test destination on mobile, delivery, attribution, and required consent with the owner"
+}

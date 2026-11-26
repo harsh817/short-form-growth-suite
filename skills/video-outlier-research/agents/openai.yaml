@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Outlier Research"
+  short_description: "Find creative references with comparable baselines."
+  default_prompt: "Use $video-outlier-research with my positioning brief to find reference videos and show which creative choice is worth testing."

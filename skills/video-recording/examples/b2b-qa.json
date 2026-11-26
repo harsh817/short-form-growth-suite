@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "kind": "recording",
+  "subject_id": "V004",
+  "mode": "simulation",
+  "status": "ready",
+  "setup": "Portrait phone, window light, quiet room, mock cards printed large",
+  "shots": [
+    "Tight opening proof",
+    "Presenter traces the API-to-ledger arrow",
+    "Close-up of the completed assertion",
+    "Hold for CTA"
+  ],
+  "footage_status": "Shoot plan only; footage pending",
+  "review": "Play each required file and check legibility, clean dialogue, and start/end handles"
+}

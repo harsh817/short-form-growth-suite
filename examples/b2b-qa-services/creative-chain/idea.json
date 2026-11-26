@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "kind": "ideas",
+  "subject_id": "V004",
+  "mode": "simulation",
+  "status": "ready",
+  "idea_id": "I004-01",
+  "audience": "QA leads preparing release sign-off",
+  "topic": "Refund-to-ledger handoff",
+  "premise": "A refund API test can pass while the downstream ledger remains blank in this mock workflow",
+  "substance": "Trace API success to an absent ledger record; add a downstream check for refund ID and amount",
+  "payoff": "At a refund boundary, verify the downstream refund ID and amount within an agreed window",
+  "evidence_ids": [
+    "proof-refund-card"
+  ],
+  "proof_notes": [
+    "proof-refund-card: original synthetic card shows API status success and no ledger row; this demonstrates a possibility, not an observed client incident"
+  ]
+}

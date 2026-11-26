@@ -1,0 +1,6 @@
+channel,platform,url,audience_match,reason,observed_at,mode
+Fixture QA lead,linkedin,,direct,Release workflow teardowns,2026-10-01,simulation
+Fixture engineering manager,linkedin,,direct,Comparisons of reporting and ownership,2026-10-01,simulation
+Fixture test educator,linkedin,,direct,Procedural demonstrations,2026-10-01,simulation
+Fixture delivery lead,linkedin,,adjacent,Common delivery mistakes,2026-10-01,simulation
+Fixture product ops analyst,linkedin,,adjacent,Visible system boundaries,2026-10-01,simulation

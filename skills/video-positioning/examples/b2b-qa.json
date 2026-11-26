@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "kind": "positioning",
+  "subject_id": "qa-services",
+  "mode": "simulation",
+  "status": "ready",
+  "audience": "QA engineering leads approaching release sign-off",
+  "trigger": "The regression suite passed but a customer workflow is untested",
+  "positioning": "I help QA leads catch missing downstream checks before release",
+  "primary_metric": "Qualified checklist sign-ups per 1,000 same-age views",
+  "platform_hypothesis": "LinkedIn, pending audience evidence"
+}

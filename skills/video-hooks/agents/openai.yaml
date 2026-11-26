@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Hooks"
+  short_description: "Design and review three-layer short-form openings."
+  default_prompt: "Use $video-hooks to build or review a short-form opening. Here is the selected idea, what the body delivers, and what viewers can see in the first frame."
