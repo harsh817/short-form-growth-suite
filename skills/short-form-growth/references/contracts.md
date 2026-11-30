@@ -2,6 +2,7 @@
 
 | Record | Contract |
 |---|---|
+| strategy.json | Optional v1 channel strategy decision. Pass its current goal, game, content job, measure, and constraints to Positioning during setup. |
 | channel.md | Positioning, Audience, Outcome, Platform, Measurement, Resources. Record assumptions and any explicit approval boundaries. |
 | research/summary.md | Watchlist, References, Evidence limits. Use observation dates, creator baseline window, raw data and provenance. Distinguish an observed outlier, an adjacent creative reference, and a simulated fixture. |
 | Video brief | Stable video ID, Goal, Evidence, Creative choices, Hypothesis. Record the 11 creative choices, decisive proof, promised payoff and any video-specific constraints. |

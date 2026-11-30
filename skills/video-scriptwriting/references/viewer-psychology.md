@@ -34,6 +34,4 @@ The viewer trades time for value. Tease what they will get, show an early sample
 
 These are options for editing. For a short story, a final image can supply the payoff without a spoken recap.
 
-**Weak:** “This one tip will change everything.” The viewer has no reason to self-select or trust it.
-
-**Better:** “If the dashboard says paid but the customer has no confirmation, check where the test stops.” The line gives a situation, a problem, and a direction to look. Use a staged example if that is the actual proof.
+In the ShowRunner write-along, a familiar streaming reference gives the viewer a way in. The typed episode idea and example output provide an early sample of the value before the narration asks the viewer to consider what permissions would be needed.

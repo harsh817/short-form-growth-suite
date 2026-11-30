@@ -1,10 +1,11 @@
-# Cooking channel · align the next step with the video
+# Course examples · choose what happens after the video
 
-Illustrative brief. A weekly meal-planning short helps busy home cooks plan three dinners. The audience asks for a way to turn the plan into a shopping list. A paid cooking membership requires more trust.
+| Instructor's example | What to carry forward |
+|---|---|
+| **Hooks workshop and recording.** Kallaway sold a live workshop and later the replay. | When the buyer already understands the offer, use a direct route. Check that the page names the exact product and the order delivers the replay or booking access promised. |
+| **Content Game signup and Gear List.** The basic signup tells a reader what to expect. The Gear List trades a specific resource for an email. | A plain signup can start the list. When the video leaves a specific task, connect the CTA to a resource that helps immediately and verify it reaches the subscriber. |
+| **Virality Blueprint.** The instructor uses a short educational email sequence. | Choose the trigger for that signup and give each email one useful step. Check the first email and verify later messages follow the intended sequence. |
+| **Sandcastles funnel.** The instructor connects helpful content and closely matched resources with education and later offers such as Sandcastles. | Keep each step about the same audience need. Check fit and fulfillment before adding more automation. |
+| **ManyChat walkthrough.** The instructor uses a keyword on a specific post, a confirming DM step, and a link to the requested resource or capture page. He also demonstrates an in-DM email capture option. | Count activation, click, and confirmed signup separately. Start with the simpler reliable route and check permission and source persistence before expanding it. |
 
-- **CTA** — “Get the editable shopping list for these three dinners.”
-- **Destination promise** — Reuse the exact recipes and say how the viewer receives the list. Deliver it once the signup is confirmed.
-- **Attribution** — Use the source video's tag. Count confirmed opt-ins that retain that tag, and divide by verified arrivals from the same video during the defined window. Record list delivery separately.
-- **Readiness** — The design can be reviewed. If the page loads but the confirmation email and source attribution have yet to be tested, launch is pending. Test those steps with authorized test data before sending traffic.
-
-If the viewers are already asking to buy the finished meal planner and checkout and delivery are verified, a direct purchase CTA serves their intent.
+These examples teach path choices. Set attribution and success rules using the creator's measured conversion event and available evidence.

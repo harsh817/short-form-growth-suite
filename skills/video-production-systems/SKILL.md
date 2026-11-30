@@ -7,11 +7,12 @@ description: Plan a short-form video batch that fits available capacity, fix a r
 
 Make a handoff people can start, finish, and verify.
 
+**Clarify at any stage.** If a new conflict or missing dependency changes who can start, what fits, or what the test can establish, ask one focused question about the highest-impact gap. Keep affected work provisional and continue with independent assignments.
+
 1. **Read the channel first.** Use its AGENTS.md, goal, latest batch review, reference library, production records and available assets. Use the requested batch ID. For standalone work, use the supplied brief and files. Separate observations, user-provided facts, and estimates.
 2. **Answer the request.** Answer direct questions first. Choose batch planning, workflow repair, or editor delegation when a handoff is requested. Route feedback on one cut to $video-editing and scoring published posts to $video-analytics.
-3. **Resolve the biggest gap.** Use the readiness checks and ask one question whose answer would most change the handoff. For “we need to post more,” explain that scripts waiting to be filmed suggest grouping shots by setup, while cuts waiting for approval suggest reserving reviewer time. Ask where the last batch stalled. Identify any material time estimate to confirm before committing.
-4. **Build the handoff.** Follow the relevant [batch](references/method.md#batch-planning), [workflow](references/method.md#workflow-repair), or [editor](references/method.md#editor-delegation) method. Give each assignment an owner, inputs, dependencies, deliverable, approver, and observable completion check.
-5. **Check and deliver.** Use the [v1 handoff](references/input-output.md) and existing project headings. Mark it `ready` when the work can start, fits the people available, and can be checked. Use `draft` for a usable proposal awaiting a material check or `needs_input` when a missing essential blocks the request. For either, name the next action and who or what can resolve it. Preserve unrelated project records.
+3. **Build the handoff.** For batches, [map Analytics evidence into slots](references/input-output.md#from-analytics) and [protect the primary comparison](references/method.md#batch-planning). For recurring delays, [repair the affected handoff](references/method.md#workflow-repair). For editor delegation, [assign roles and plan the comparison and revision](references/method.md#editor-delegation). Give each assignment an owner, inputs, dependencies, deadline, deliverable, approver, and observable completion check.
+4. **Check and deliver.** Use the [v1 handoff](references/input-output.md) and existing project headings. Mark it `ready` when the work can start, fits each person's available time, and has owners for release and measurement where applicable. Use `draft` for a usable proposal awaiting a material check or `needs_input` when a missing essential blocks the requested work. For either, name the next action and who can resolve it. Preserve unrelated project records.
 
 ## Readiness
 
@@ -35,4 +36,19 @@ flowchart TD
     F -->|No| H["Name the missing input or reduce scope"]
 ```
 
-Use the [prompt shortcuts](assets/prompts.md), [handoff template](assets/handoff.json), or [worked cooking example](examples/second-niche.md) when useful.
+Use the [prompt shortcuts](assets/prompts.md), [handoff template](assets/handoff.json), and [course examples](examples/second-niche.md).
+
+## Termination contract
+
+From the skill directory, validate an intended ready handoff.
+
+```text
+python scripts/check_handoff.py "<packet-path>" --kind production-systems --require-ready
+```
+
+Exit 0 confirms v1 packet structure and ready status. Apply the [editorial checks](references/quality-checks.md) to confirm capacity and usability. For a useful draft or needs-input packet, omit `--require-ready` and record the exact next action.
+
+| Fixture | Expected result |
+|---|---|
+| [Simulated batch plan](examples/b2b-qa.json) | Exit 0 |
+| [Ready packet missing measurement](examples/invalid-production-systems-missing-measurement.json) | Exit 1 with `production-systems.measurement requires a nonempty string.` |

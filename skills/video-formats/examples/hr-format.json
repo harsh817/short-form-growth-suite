@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "kind": "formats",
+  "subject_id": "HR-TRANSFER-01",
+  "mode": "simulation",
+  "status": "ready",
+  "format": "Breakdown",
+  "viewer_job": "Identify one rollout check before approving a transfer policy.",
+  "beat_order": [
+    "Show the documented transfer decision.",
+    "Explain the detail HR needed to check.",
+    "Show the rollout check readers can apply."
+  ],
+  "treatment": "One phone-filmed narrator with a readable crop of the supplied decision and a final checklist card.",
+  "tradeoff": "An A/B comparison needs two evidenced rollout choices. The available document supports a clear breakdown of one decision."
+}

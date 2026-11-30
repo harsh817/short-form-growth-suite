@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "kind": "production-systems",
+  "subject_id": "batch-001",
+  "mode": "simulation",
+  "status": "ready",
+  "objective": "Retest the visible-gap teardown without overloading two hours per week",
+  "slots_or_assignments": [
+    "Three close teardown replications",
+    "Four videos across two matched hook pairs",
+    "Three CTA experiment slots"
+  ],
+  "dependencies": "Approved scripts, synthetic props, creator takes and available editor",
+  "acceptance": "Editor can locate assets, identify intended effect, and verify legibility, captions, audio and CTA"
+}

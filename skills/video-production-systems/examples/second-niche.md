@@ -1,15 +1,9 @@
-# Worked batch plan · Home cooking
+# Course examples · plan the work and teach the edit
 
-Illustrative rehearsal. The time budget and metrics below are sample inputs.
+| Instructor's example | What to carry forward |
+|---|---|
+| **Batch worksheet.** The board moves from individual reference videos to reusable winning components and then ten named slots. Its worked format split is three breakdowns, three listicles, and four day-in-the-life videos. | Link slots to specific evidence. Group enough attempts to learn about a format while preserving the agreed comparison and adjusting the schedule to capacity. |
+| **Founder plus editor.** The founder retains research, scripting, recording, posting, and analysis. The editor takes the raw material and returns a finished cut. | Delegate the queue supported by production evidence. Give the editor approved inputs, an approver, and time for revision. The founder can stay on screen and retain the other responsibilities. |
+| **Apple Ring editor review.** Nox's first cut used a Michael Jordan ring GIF near the opening while the stronger device imagery was later in the cut. Kallaway compared the same footage with his version, which used the proposed device imagery during the first spoken line. | Show the editor the specific difference and explain the viewer effect. Check that a viewer can identify the subject of the first line from the picture and words together. Invite questions, then apply that same check to the revision. |
 
-**Objective.** Test whether showing the finished dish before the first recipe step increases saves. The prior review calls for two matched pairs of comparable recipes. Change the opening order. Keep recipe difficulty, runtime, caption style, CTA, and platform comparable.
-
-| Assignment | Owner | Inputs and dependencies | Deliverable and acceptance | Approver |
-|---|---|---|---|---|
-| Script and shoot V005–V008 | Mina | Four recipe briefs, ingredients, reserved kitchen | Labeled scripts and clips with both opening types and clear shots of each key step | Mina |
-| Edit two result-first and two step-first cuts | Ari | Approved scripts and Mina’s labeled footage | Four vertical exports with the assigned opening order, readable steps, and intelligible speech | Lee |
-| Review, publish, and capture results | Lee | Ari’s exports, assigned publication slots, dashboard access | Quality-checked exports, actual publication times, and one comparable snapshot per post | Lee |
-
-**Capacity.** Mina spends 40 minutes scripting and 60 filming out of 120 available. Ari spends 100 editing and reserves 20 for revisions out of 150. Lee spends 40 reviewing and 20 publishing out of 75. Lee reserves the remaining 15 minutes for snapshots at the measurement window. The batch fits those estimates.
-
-**Measurement.** At seven days ±24 hours from actual publication, use saves per 1,000 views with a 500-view floor per post. Give result-first openings more slots only if both eligible pairs favor them and the combined result-first rate exceeds 28 per 1,000. If either pair is ineligible, repeat it before applying the rule.
+The format split, team arrangements, and editor comparison are course examples. Use actual capacity, approved assets, and the batch's measurement rules when making a plan.

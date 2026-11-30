@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "subject_id": "HR-TRANSFER-01",
+  "mode": "simulation",
+  "status": "ready",
+  "kind": "hooks",
+  "idea_id": "hr-transfer-01-idea",
+  "hook_id": "hr-transfer-01-hook",
+  "spoken_hook": "Before you approve a transfer, check these two dates.",
+  "visual_hook": "Proposed phone-readable simulated source card showing the notice and effective dates.",
+  "text_hook": "Check these two dates",
+  "promise": "Before approving a transfer, compare the written notice date with the planned effective date and flag an unexplained gap.",
+  "proof_use": "Use the date pair in HR-SIM-DATES and explain the practical check in the body.",
+  "evidence_ids": [
+    "HR-SIM-DATES"
+  ]
+}

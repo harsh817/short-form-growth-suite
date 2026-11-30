@@ -1,22 +1,19 @@
-# Positioning a QA services channel
+# Course cases for viewer and promise
 
-## Guiding a vague answer
+## Narrow the niche when it changes the help
 
-| User says | Weak guidance | Better guidance |
-|---|---|---|
-| “I help tech companies improve software quality.” | “Your positioning is ‘I help tech companies improve software quality.’” | “That gives us the field. QA leads deciding whether to ship and engineering managers trying to stop recurring incidents would look for different videos. Which problem do clients already bring you? One example is enough.” |
-| “Is ‘software quality’ too broad?” | “Tell me your niche, avatar, offer, and platform first.” | “It works as your topic. For positioning, use a moment a viewer recognizes, such as a QA lead deciding whether to ship when the regression suite is green. Is that the decision you want to help with?” |
-| “I’m new and have no client results.” | “Position yourself as the expert who reduces production bugs.” | “What could you show honestly today? A labeled mock can show why a green API result can still leave a refund missing from the ledger. You can teach people to spot the gap in that workflow.” |
+Kallaway moves from social-media growth to growth for business owners to growth for information and coaching businesses. He separately uses local restaurants in Washington, DC to illustrate a narrower niche. Choose a more specific audience when it changes which cases and problems the creator can address well. Narrowing also reduces the number of eligible viewers.
 
-## Completed handoff
+His first-reps authority statement connects business owners, faster social-media growth, and more organic leads. A broad description such as social-media tips gives an agent fewer grounds for deciding whether a creator serves the same viewer or whether a reference supports the intended business outcome.
 
-**Brief** — A QA consultancy serves QA leads preparing for release sign-off. It can demonstrate synthetic release workflows on a phone. The immediate campaign goal is qualified checklist sign-ups and the longer-term goal is qualified discovery calls.
+## Chair test and content directions
 
-- **Positioning** — I help QA leads with end-to-end release checks so they can spot missing downstream evidence before sign-off. Recurring topics include missing downstream records, misleading green reports, and approval ownership.
-- **Audience** — QA leads deciding whether to ship when regression is green and a critical customer workflow is still unverified. A good reference helps a release owner decide what evidence to collect. A popular general QA tools roundup is a near miss because it answers a different question.
-- **Outcome** — The viewer can choose a missing downstream check. The channel’s immediate goal is a sign-up for the release handoff checklist.
-- **Platform** — LinkedIn is an untested starting point. Verify audience fit by finding relevant discussions and reference posts from QA or engineering release owners.
-- **Measurement** — Qualified checklist sign-ups per 1,000 same-age views, from the campaign’s existing measurement plan.
-- **Resources** — Phone and mock refund-to-ledger examples. The mock demonstrates the method in a synthetic workflow.
+Tom and Tamara are the instructor's hypothetical owners. Their product or service already sells modestly. They have watched tutorials and may have tried a creator or coach but still lack an organic short-form system. The details help decide what a useful next lesson should address. Use a real viewer's last attempt to test a portrait like this before treating it as observed.
 
-**Status:** Ready for research in this simulation. See the [v1 packet](b2b-qa.json).
+The chocolate-chip muffin example maps the steps of making a first batch so topics come from the work a viewer needs to do. Kallaway does something similar with scriptwriting pains, such as how long a script should be and how to write faster. Rank the obstacles by the outcome they block and use a practical answer for each content direction.
+
+## Screen research by the viewer's job
+
+The instructor tells a dentist who wants to reach older patients to study dental creators who serve those patients. A dental topic fits when it helps the intended patient with their problem. As an application of that rule, a same-topic reference aimed at training dental professionals serves a different job.
+
+In the entrepreneur-marketing demo, Kallaway opens The Social Pear's profile before including it. Use a profile's actual content to check who it helps. Search rankings and view counts alone cannot establish that match.

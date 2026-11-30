@@ -1,38 +1,38 @@
 ---
 name: video-growth
-description: Diagnose where a short-form channel loses intended viewers, profile visits, or follows, and plan one targeted growth test or measurement diagnostic.
+description: Diagnose where short-form channel growth is slowing and choose one evidence-backed experiment or measurement check. Use for diagnose-growth.
 ---
 
-# Video Growth
+# Video Growth Diagnosis
 
-Find where the intended viewer stops and choose one test. Route published-batch scoring to $video-analytics and measured offer-completion friction to $video-funnels.
+Locate where qualified reach, profile discovery, or follow conversion is slowing. For a published-batch scoring or winner-teardown request, hand off to $video-analytics with the available context and stop the growth workflow. Route measured offer-completion friction to $video-funnels with the evidence.
 
-1. **Read the channel first.** Use the goal, recent comparable results, publishing records, profile, and CTA path. In a channel project, read AGENTS.md and relevant records for the requested channel ID. Use available dashboards or exports. Reuse evidence before asking one question about the gap that most changes the decision.
-2. **Locate the slowdown.** Compare the same platform and comparable periods. Use the [diagnostic method](references/method.md#locate-the-slowdown). Call a stage a likely bottleneck when the evidence distinguishes it from the nearest alternative. Label proxies and missing counts. If a key step is unmeasured, name two plausible explanations and the smallest check that could distinguish them.
-3. **Choose one action.** Use the [growth levers](references/method.md#choose-one-growth-lever) when evidence favors a stage. Otherwise give a measurement diagnostic. When business viewers reach the offer and completion weakens, pass the stage, counts, time window, and competing explanation to $video-funnels.
-4. **Hand off the decision.** Use the [output contract](references/input-output.md). Give the goal, evidence and limits, one change, controls, metric, window, minimum sample, and success rule. Use the channel baseline when available. If it is missing, establish it in a measurement diagnostic. Use `draft` for a provisional recommendation and `needs_input` when essential evidence blocks the requested diagnosis. Give an actionable next step.
+**Clarify at any stage.** If missing or conflicting evidence could change the stage or test, ask one focused question about the highest-impact gap. Keep the affected diagnosis provisional and continue with verified evidence. If the key transition cannot be measured yet, give one diagnostic and state what each possible result would support.
 
-## Readiness
+1. **Read the goal and evidence.** In channel mode, read AGENTS.md, the channel goal, available publishing and measurement records, the profile and CTA path, and the [Analytics handoff](references/input-output.md#from-analytics). Accept equivalent evidence in a standalone brief. For a tracked business offer, check attributed conversion or revenue efficiency before recommending more reach.
+2. **Trace the measured paths.** Use the [stage comparison](references/method.md#locate-the-slowdown) to compare raw counts and explicit denominators with their own baseline. Keep direct follows and direct CTA actions separate from profile-driven transitions. Name a likely bottleneck only when the evidence distinguishes it from the closest alternative.
+3. **Choose one action.** Use the [stage-specific levers](references/method.md#choose-one-growth-lever) for a supported diagnosis. If a key fact cannot be recovered, name two plausible explanations and the smallest check that would separate them. For offer completion, give Funnels the counts, mature window, attribution and competing explanations.
+4. **Deliver the [decision](references/input-output.md#decision-and-handoff).** Give one change or check, baseline, controls, metric, observation window, minimum sample, and a success rule. Use `draft` for a provisional recommendation and `needs_input` when essential evidence blocks the requested diagnosis. A separately requested measurement plan can be ready while the diagnosis remains open.
 
-| Check | Ask only if unresolved |
+| Readiness check | Resolve only if it changes the decision |
 |---|---|
-| Goal | What should improve next: on-target reach, follows, or a business outcome? |
-| Audience fit | What evidence shows these viewers are the people you want to reach? |
-| Where viewers stop | Over the same period, what do we know about views, profile visits, follows, and the intended action? |
-| Feasible change | Which one thing can you change while keeping the other conditions reasonably stable? |
+| Goal and audience | Which outcome matters? What shows the attention is on target? |
+| Stage and attribution | Which transition changed in comparable observations? Can the count be linked to that path? |
+| Test | What single change can be made? Can the team observe the result at a usable sample size? |
 
-```mermaid
-flowchart TD
-    A["Read the goal and trace the measured viewer path"] --> B{"Can the evidence locate the slowdown?"}
-    B -->|No| C["Choose one check that separates the likely explanations"]
-    B -->|"Low or off-target reach"| D["Test one topic, angle, or distribution change"]
-    B -->|"Relevant views but few visits"| E["Test one reason to visit"]
-    B -->|"Relevant visits but few follows"| F["Test one reason to follow"]
-    B -->|"Offer visits hold but completions fall"| G["Hand the evidence to video-funnels"]
-    C --> H["Specify metric, window, minimum sample, and decision rule"]
-    D --> H
-    E --> H
-    F --> H
+Use the [course examples](examples/second-niche.md) and [prompt shortcuts](assets/prompts.md).
+
+## Termination contract
+
+From the skill directory, check an intended ready packet.
+
+```text
+python scripts/check_handoff.py "<growth-packet>" --kind growth --require-ready
 ```
 
-Use the [worked examples](references/method.md#worked-examples), [worked cooking example](examples/second-niche.md), and [prompt shortcuts](assets/prompts.md) when useful.
+Exit 0 confirms the v1 fields and ready status. Apply the [editorial checks](references/quality-checks.md) to the diagnosis or measurement plan. For a useful draft or needs-input packet, omit `--require-ready` and record the exact next action.
+
+| Fixture | Expected result |
+|---|---|
+| [Simulated growth test](examples/b2b-qa.json) | Exit 0 |
+| [Growth packet missing measure](examples/invalid-growth-missing-measure.json) | Exit 1 with `growth.measure requires a nonempty string.` |

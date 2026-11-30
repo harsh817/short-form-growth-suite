@@ -15,6 +15,4 @@ Choose one viewer action that extends the value already delivered. Confirm the o
 | Leads | Transformation + trigger | A supported before/after makes the method worth requesting. |
 | Sales | Direct offer / service pitch | An appropriate offer addresses the problem and the viewer is ready for it. |
 
-**Weak:** “Comment ‘guide’ and I’ll send you everything.” It leaves the benefit unclear and promises an unidentified asset.
-
-**Better:** “Save this for your next sign-off. Check which system owns the final record.” If a release checklist actually exists, offer it by name and explain what the viewer will do with it. For a story whose value is the final beat, leave space for that beat to land.
+In the instructor's Trial Reels draft, the offered strategy document continues the subject of the video. Use that fit as the test. Confirm the asset and the delivery path before promising it. When the viewer already has what they need or the story earns its ending with a final image, leave room for the payoff.

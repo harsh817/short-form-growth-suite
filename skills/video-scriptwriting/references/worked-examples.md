@@ -16,14 +16,14 @@ Use for a narrated reveal with a physical mechanism or dependent second discover
 
 ### Sentence-level edit decisions
 
-| Moment in the produced voiceover | What the viewer knows now | Weak substitute and failure |
+| Moment in the produced voiceover | What the viewer knows now | Editing check for a new draft |
 |---|---|---|
-| The suit and garage are named together. | A recognizable movie object is being built in a place the viewer can picture. | “This engineer is working on something insane.” The listener has no object to imagine. |
-| The reactor arrives as a requirement. | The builder has another problem to solve before the suit can function. | “He also built a reactor.” The same fact loses its reason for being here. |
-| The next invention is named, then the voiceover shows what happens when he flexes. | The viewer can see why the sensor exists and what it does. | “It uses advanced motion technology.” The only explanation is a label. |
-| A second invention makes the thrusters and cutters work. | The build has a new capability. This beat expands the claim. | “The technology is also incredibly advanced.” The story stays where it was. |
-| The script moves from the suit's functions to years of footage documenting the work. | The project has a history the viewer can see, and its next milestone has stakes. | “There’s more on his YouTube.” This names a channel and skips the reason to care. |
-| The final image returns to the improvised build and the fictional character. | The story comes back to the unlikely setting that opened it. | “This is why innovation is so powerful.” The close could belong to any video. |
+| The suit and garage are named together. | A recognizable movie object is being built in a place the viewer can picture. | Name the specific object and place before an evaluation of either. |
+| The reactor arrives as a requirement. | The builder has another problem to solve before the suit can function. | Explain why this new fact follows from the builder's goal. |
+| The next invention is named, then the voiceover shows what happens when he flexes. | The viewer can see why the sensor exists and what it does. | Put the physical response right after the necessary technical label. |
+| A second invention is described as powering the thrusters and cutters. | The narration introduces another function. | Check that a new function adds something the evidence can show. |
+| The script moves from the suit's functions to years of footage documenting the work. | The project has a history the viewer can see, and its next milestone has stakes. | Give the viewer the discovery that makes the next question worthwhile. |
+| The final image returns to the improvised build and the fictional character. | The story comes back to the unlikely setting that opened it. | End on an image or implication that belongs to this story. |
 
 ## AI Netflix / ShowRunner · produced write-along
 

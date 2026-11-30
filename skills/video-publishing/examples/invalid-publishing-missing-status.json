@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "kind": "publishing",
+  "subject_id": "V004",
+  "mode": "simulation",
+  "status": "ready",
+  "platform": "LinkedIn",
+  "caption": "The refund API can pass in this mock flow while the ledger still lacks a row. Map one downstream assertion before release.",
+  "cover": "Green test. Missing ledger entry.",
+  "destination_status": "Checklist link and attribution test pending owner URL"
+}

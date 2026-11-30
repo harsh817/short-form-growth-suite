@@ -1,15 +1,17 @@
-# Phone photography · compare two premises
+# Course cases for angles and proof
 
-**Brief** — Parents want fewer blurry phone photos of their kids indoors. The creator photographed the same moving toy near a window and in a dim hallway with the same phone and shooting mode. In this illustrative example, the window shot shows less motion blur. They can also demonstrate two ways to hold a phone for still portraits.
+## The blackout exercise
 
-**Weak** — “Three settings that make every indoor photo sharper.” The comparison tests locations, and its result does not establish a universal effect.
+The instructor uses a blackout to separate obvious advice from useful surprise. Flipping a light switch is familiar advice, and waiting for sunrise offers no useful action now. He then gives an invented battery claim that sounds surprising and explicitly warns against using it. The exercise teaches that novelty can make a claim worth checking. The brief still needs evidence and an action the viewer can actually take.
 
-**Better** — Choose the window-versus-hallway comparison. It addresses the viewer's immediate problem of subject motion. A grip comparison can serve a viewer focused on holding the phone steady for a still portrait.
+## Trial Reels research demo
 
-- **Topic** — Blurry indoor action photos.
-- **Premise** — See what changed when I photographed the same moving toy near a window and in a dim hallway.
-- **Central angle and substance** — Compare the two supplied shots at the same crop and point out what is visible. Show where each was taken and explain that the phone and shooting mode stayed the same.
-- **Payoff** — Try a brighter spot for the next indoor action shot and compare how clearly the moving subject comes out.
-- **Anchor visual and evidence limit** — Two side-by-side toy photos. This illustrative comparison shows one setup and supports a practical thing to try. It cannot show that any phone setting guarantees sharp photos.
+| Research field | What the instructor demonstrates |
+|---|---|
+| Seed and originating reference | Starts with a specific Trial Reels post by Sam Gaudet and records the original post link in his brief. This locates the source of the idea. |
+| Hero angle | Drafts a claim about growing a small account by using Trial Reels in a specific way. This is a working thesis from the demo. |
+| Useful substance | Sets aside advice to post four times a day because it is impractical for the intended viewer. Looks for a lower-effort mechanism. |
+| Facts and limits | The source clip and AI suggestions provide leads about reposting, reach, and workflow. The demo does not verify those claims or its predicted view count. |
+| Anchor visual decision | A source excerpt can illustrate the starting point. Before promising a growth result, find evidence that would support the result and identify an available visual that makes it clear. |
 
-If the shots are only planned, mark the idea draft and ask the creator to run the comparison before promising a difference.
+Use the example to learn the research decisions. Keep the eventual payoff within what the verified material can support.

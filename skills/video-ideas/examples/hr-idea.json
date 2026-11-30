@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "subject_id": "HR-TRANSFER-01",
+  "mode": "simulation",
+  "status": "ready",
+  "kind": "ideas",
+  "idea_id": "hr-transfer-01-idea",
+  "audience": "HR heads reviewing a transfer rollout at growing Indian employers",
+  "topic": "People-policy transfers",
+  "premise": "One documented transfer decision shows why HR should check the notice date against the effective date before rollout.",
+  "substance": "In the simulated case, the notice and effective date can be read on the same record. Compare those dates, then translate that check into one rollout action.",
+  "payoff": "Before approving a transfer, compare the written notice date with the planned effective date and flag an unexplained gap.",
+  "evidence_ids": [
+    "HR-SIM-DATES"
+  ],
+  "proof_notes": [
+    "Synthetic case record in examples/hr-source-card.md. It shows two dates and establishes no management motive or legal conclusion. A phone-readable card is proposed."
+  ]
+}

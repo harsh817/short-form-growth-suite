@@ -7,9 +7,11 @@ description: Choose or diagnose a short-form video's conversion path from CTA to
 
 Choose the shortest path the viewer is ready to complete. Route audience or profile drop-off to $video-growth and post package checks to $video-publishing.
 
-1. **Read the channel first.** Use the channel goal, video payoff and approved CTA, offer, destination, and any growth or analytics handoff. In a channel project, read AGENTS.md and relevant records for the channel ID. Inspect the destination or dashboard when accessible. Ask one question about the gap most likely to change the path.
-2. **Choose the path.** Use the [path selection guide](references/method.md#choose-a-path). Use a direct action when the offer is clear and the viewer is ready. When the viewer needs a useful step first, offer a resource that solves the same problem, deliver it, and add relevant follow-up where appropriate. Draft one exact CTA, the destination promise, and what happens after the viewer acts. For an existing path, identify the first measured drop-off and the smallest check that distinguishes likely causes.
-3. **Define and verify.** Record source video, conversion event, denominator, and attribution window. Use the readiness checks below. State which launch checks were verified and which are pending. Get authorization before launching or making external changes, including tests that would create a real order, booking, or contact.
+**Clarify at any stage.** If missing or conflicting evidence changes the path, launch check, or likely drop-off, use evidence already available, then ask one focused question about the highest-impact gap. If two booking counts could change the diagnosis and you cannot reconcile them, ask for the confirmed, source-matched records for that window. Keep the affected decision provisional and continue with verified evidence.
+
+1. **Read the channel first.** Use the goal, video payoff, approved CTA, offer, destination, and any [Growth handoff](references/input-output.md#from-growth-diagnosis). In channel mode, read AGENTS.md and relevant records for the channel ID. Inspect available evidence before asking.
+2. **Choose or diagnose the path.** For a design, use the [path selection guide](references/method.md#choose-a-path). Give one exact CTA, matching destination promise, and delivery or follow-up. For an existing path, [verify the first measured drop](references/method.md#attribute-and-diagnose) and give one check that distinguishes competing causes.
+3. **Define and verify.** Record source video, confirmed conversion event, denominator, and attribution window. Check the exact mobile path, fulfillment, source persistence, and applicable permission. State what passed and what is pending. Get authorization before launching or making external changes, including tests that would create a real order, booking, or contact.
 4. **Hand off.** Use the [output contract](references/input-output.md) for publishing and analytics. If an essential check or asset blocks the requested deliverable or launch, use `needs_input`. Use `draft` for a provisional design and give a concrete next action.
 
 ## Readiness
@@ -36,4 +38,19 @@ flowchart TD
     G -->|No| I["Name the exact check or asset pending"]
 ```
 
-Use the [worked examples](references/method.md#worked-examples), [worked cooking example](examples/second-niche.md), and [prompt shortcuts](assets/prompts.md).
+Use the [course examples](examples/second-niche.md) and [prompt shortcuts](assets/prompts.md).
+
+## Termination contract
+
+From the skill directory, validate an intended ready handoff.
+
+```text
+python scripts/check_handoff.py "<packet-path>" --kind funnels --require-ready
+```
+
+Exit 0 confirms v1 structure and ready status for the requested handoff. Apply the [editorial checks](references/quality-checks.md) to distinguish review-ready, launch-ready, and active. For a useful draft or needs-input packet, omit `--require-ready` and record the exact next action.
+
+| Fixture | Expected result |
+|---|---|
+| [Simulated funnel design](examples/b2b-qa.json) | Exit 0 |
+| [Ready packet missing its launch check](examples/invalid-funnels-missing-launch-check.json) | Exit 1 with `funnels.launch_check requires a nonempty string.` |

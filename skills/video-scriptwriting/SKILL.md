@@ -1,18 +1,22 @@
 ---
 name: video-scriptwriting
-description: Write, diagnose, or revise complete educational and storytelling shorts, with spoken narration and visual handoff. Use worked benchmarks to shape the body and earn the ending.
+description: Write, review, or revise a short-form script and production handoff. Use for write-script, spoken narration, and scripts that preserve an approved opening and deliver its payoff.
 ---
 
 # Short-form scriptwriting
 
-Write one short the intended viewer would choose to finish. Route premise-only work to $video-ideas and opening-only work to $video-hooks. Apply direct-response guidance when the user asks for an ad.
+Write the script that delivers the selected opening. Route opening-only requests and material changes to a selected opening to $video-hooks. Route premise-only work to $video-ideas. Apply direct-response guidance when the user asks for an ad.
 
-1. **Intake.** Start with the viewer, premise or rough topic, and available evidence or story material. In a channel project, read its AGENTS.md and the selected idea and hook packets. Preserve approved wording, narrator setup, and explicit constraints. Duration and CTA are optional unless they change the script. Use the readiness questions below only for material gaps.
-2. **Choose the point.** State what the viewer should understand differently by the end. For a vague or repeatedly rejected brief, show two genuinely different angles and what would earn each payoff. Ask one question that changes the choice. State assumptions for reversible details. Use the [angle test](references/idea-and-angle.md) when the premise still reads like a topic or chronology.
-3. **Choose the benchmark.** Match the viewer question, decisive evidence or scene, and delivery mode to a [produced benchmark](references/worked-examples.md). Map its opening question, first proof, meaningful turn, and payoff to this script. If no produced example fits, name the closest [taught story structure](references/story-structures.md) and why it fits. Preserve the requested number of speakers.
-4. **Draft one causal chain.** Establish why the viewer cares, give the closest useful answer early, and make each beat answer, complicate, or follow from the last. Pair the decisive mechanism or choice with a visible action. Close the opening question and show what the answer means. Use the [writing method](references/method.md) for structure, proof, cadence, and CTA decisions.
-5. **Read and compare.** Read only the narration. Point to its exact relevance line, first proof beat, meaningful turn, and ending. Compare where each occurs and what it does with the chosen benchmark. Fix the earliest failure and reread before moving on. Use the [editorial checklist](references/quality-checklist.md). For a critique or rejected draft, show the failed line or beat, its revision, and what the change fixes. See the [calibration examples](references/editorial-calibration.md).
-6. **Deliver.** Use the [four-part package](references/output-templates.md) for a complete request and the [packet contract](references/input-output.md) for downstream or channel use. Preserve the selected opening and linked evidence. Surface any conflict between the approved hook and available proof. Propose a narrower promise for approval and keep the original as a recorded decision.
+**Clarify at any stage.** Use supplied context first. If a missing or conflicting fact could change the narration, proof, or payoff, ask a focused question and keep the affected work provisional. Continue independent work and reserve stated defaults for low-impact, reversible details.
+
+## Full script
+
+1. **Intake.** Start with the viewer, premise or rough topic, and available evidence or story material. In a channel project, read its AGENTS.md and the selected idea and hook packets. Preserve the exact approved wording and its scope, narrator setup, and explicit constraints. Duration and CTA are optional unless they change the script. Use the readiness questions below only for material gaps.
+2. **Set the question and ending first.** Write the question the opening raises and one supported final answer before drafting the middle. Choose one lens that makes the stakes clear. For a vague or repeatedly rejected brief, show two possible angles and what would earn each payoff, then ask one question that changes the choice. Use the [angle test](references/idea-and-angle.md).
+3. **Select evidence and a benchmark.** Keep the facts, scenes, or examples that serve that ending. Reuse the approved format when it appears in the idea brief or a format decision. Keep that format separate from the delivery mode. Match the viewer question and proof to a [produced benchmark](references/worked-examples.md) or the closest [taught structure](references/story-structures.md). Transfer its opening, first proof, turn, and payoff. If evidence changes the structure, revise within the approved format. Send conflicts with an approved format, count, or promise to its owner before changing it.
+4. **Order the beats.** Lead with what happened and why it matters. Give the first useful answer early and pair the decisive mechanism or choice with an action the viewer can see. Put the next answer or real complication next. End on the supported implication, consequence, or image. Add a CTA only when it continues the value and its destination exists. See the [writing method](references/method.md).
+5. **Read, fix, reread.** Read the clean narration as a cold listener. Locate the first line where context, interest, logic, or belief breaks. Fix that line or order, then reread through the payoff. Check the exact relevance line, first proof, turn, and ending against the benchmark. Use the [editorial checklist](references/quality-checklist.md) and [course revision cases](references/editorial-calibration.md). For a critique, show the failing line, its revision, and what the edit fixes.
+6. **Hand off the proof shots.** Use the [four-part package](references/output-templates.md) and [packet contract](references/input-output.md) as requested. Keep the approved spoken line verbatim, preserve the selected opening visual and title, and name each must-have proof shot, evidence ID, and availability. If an essential shot is lost, keep the affected handoff provisional and ask the question that settles whether to recover proof or seek approval for a narrower promise.
 
 ## Readiness
 
@@ -26,3 +30,20 @@ Write one short the intended viewer would choose to finish. Route premise-only w
 Use `draft` for a specific script awaiting a material check and `needs_input` when a necessary decision or proof is missing. Give the exact next action. A complete template or valid packet still needs the editorial pass.
 
 Use the [prompt shortcuts](assets/prompts.md) for common requests.
+
+## Termination contract
+
+From the skill directory, validate the script against the idea and selected opening. For a full chain, Hook Writer validates the opening against the idea first.
+
+```text
+python scripts/check_handoff.py "<script.json>" --kind scriptwriting --require-ready --upstream "<idea.json>" --upstream "<hooks.json>"
+```
+
+For standalone packets with no upstream records, run the command without upstream arguments and label linkage unverified. Exit 0 confirms the packet checks. Check the exact approved words and where the body earns the promise. Correct the reported issue before marking the requested deliverable ready or give the exact next action.
+
+| Fixture | Expected result |
+|---|---|
+| [Idea](examples/idea-b2b-qa.json) → [Opening](examples/hook-b2b-qa.json) → [Script](examples/b2b-qa.json) | Script verification exits 0 with both upstream packets. |
+| [Revised opening](examples/revised-hook.json) with the original script | The revised hook validates against the same idea. The original script exits 1 with `hook_id differs from upstream hooks.` |
+
+Use the [QA, Othello-GPT, and Mars regressions](examples/b2b-qa.md) when checking the writing process with material outside the course.

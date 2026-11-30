@@ -32,17 +32,25 @@ def check_fields(packet: dict, registry: dict) -> dict:
     if not nonempty(packet.get("subject_id")):
         raise ValueError("subject_id must identify the video, channel or batch.")
     contract = registry["contracts"][kind]
-    if packet["status"] != "ready":
-        if not nonempty(packet.get("next_action")):
-            raise ValueError("A draft or needs_input handoff requires next_action.")
-        return contract
-    for field, field_type in contract["fields"].items():
+    is_ready = packet["status"] == "ready"
+    if is_ready:
+        for field, field_type in contract["fields"].items():
+            value = packet.get(field)
+            valid = nonempty(value)
+            if field_type == "list":
+                valid = isinstance(value, list) and bool(value) and all(map(nonempty, value))
+            if not valid:
+                raise ValueError(f"{kind}.{field} requires a nonempty {field_type}.")
+    elif not nonempty(packet.get("next_action")):
+        raise ValueError("A draft or needs_input handoff requires next_action.")
+    for field, choices in contract.get("choices", {}).items():
         value = packet.get(field)
-        valid = nonempty(value)
-        if field_type == "list":
-            valid = isinstance(value, list) and bool(value) and all(map(nonempty, value))
-        if not valid:
-            raise ValueError(f"{kind}.{field} requires a nonempty {field_type}.")
+        if not is_ready and value in (None, ""):
+            continue
+        if value not in choices:
+            raise ValueError(f"{kind}.{field} must be one of: {', '.join(choices)}.")
+    if not is_ready:
+        return contract
     for field in contract.get("unique", []):
         if len(set(packet[field])) != len(packet[field]):
             raise ValueError(f"{kind}.{field} contains duplicate values.")
@@ -68,6 +76,8 @@ def validate(packet: dict, registry: dict, upstream: list[dict] | None = None,
         inputs[source["kind"]] = source
     for kind, rules in contract.get("upstream", {}).items():
         if kind not in inputs:
+            if rules.get("optional", False):
+                continue
             raise ValueError(f"{packet['kind']} is missing required upstream {kind}.")
         source = inputs[kind]
         for field in ("subject_id", "mode"):

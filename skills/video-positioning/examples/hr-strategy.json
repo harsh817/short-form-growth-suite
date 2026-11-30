@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "kind": "channel-strategy",
+  "subject_id": "indian-hr-rehearsal",
+  "mode": "simulation",
+  "status": "ready",
+  "business_goal": "Earn qualified demo enquiries from HR heads at growing Indian employers.",
+  "content_game": "authority-building",
+  "decision_rationale": "Buyer trust is the current barrier. Explanatory products would fit if buyers already trusted the team and needed to see the software in use.",
+  "content_job": "Teach people-policy decisions using documented Indian cases.",
+  "primary_metric": "Attributed qualified demo enquiries",
+  "measurement_basis": "direct",
+  "measurement_plan": "Count campaign-tagged demo enquiries from the intended segment that qualify in the CRM over a 30-day reporting window.",
+  "constraints": "One evidence-backed case each week. Use accessible sources and disclose gaps."
+}

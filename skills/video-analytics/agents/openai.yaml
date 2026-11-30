@@ -1,4 +1,4 @@
 interface:
   display_name: "Video Analytics"
-  short_description: "Score comparable posts and plan useful retests."
+  short_description: "Review batch results and diagnose growth."
   default_prompt: "Use $video-analytics on my batch. Here are the channel goal, dated observations, and video briefs. Tell me what to retest and how to judge it."

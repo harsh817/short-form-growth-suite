@@ -1,0 +1,4 @@
+interface:
+  display_name: "Channel Strategy"
+  short_description: "Choose the content goal and primary success measure."
+  default_prompt: "Use $video-channel-strategy to choose one content strategy for my business and show how I should measure it."

@@ -1,6 +1,31 @@
 {
   "version": 1,
   "contracts": {
+    "channel-strategy": {
+      "fields": {
+        "business_goal": "string",
+        "content_game": "string",
+        "decision_rationale": "string",
+        "content_job": "string",
+        "primary_metric": "string",
+        "measurement_basis": "string",
+        "measurement_plan": "string",
+        "constraints": "string"
+      },
+      "choices": {
+        "content_game": [
+          "mainstream-fandom",
+          "category-fandom",
+          "intuitive-products",
+          "explanatory-products",
+          "authority-building"
+        ],
+        "measurement_basis": [
+          "direct",
+          "proxy"
+        ]
+      }
+    },
     "positioning": {
       "fields": {
         "audience": "string",
@@ -8,6 +33,12 @@
         "positioning": "string",
         "primary_metric": "string",
         "platform_hypothesis": "string"
+      },
+      "upstream": {
+        "channel-strategy": {
+          "optional": true,
+          "match": ["primary_metric"]
+        }
       }
     },
     "outlier-research": {
@@ -17,6 +48,11 @@
         "baseline": "string",
         "pattern": "string",
         "evidence_limit": "string"
+      },
+      "upstream": {
+        "positioning": {
+          "optional": true
+        }
       }
     },
     "formats": {
@@ -41,7 +77,12 @@
       },
       "unique": [
         "evidence_ids"
-      ]
+      ],
+      "upstream": {
+        "formats": {
+          "optional": true
+        }
+      }
     },
     "hooks": {
       "fields": {

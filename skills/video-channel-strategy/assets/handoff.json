@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "kind": "channel-strategy",
+  "subject_id": "",
+  "mode": "live",
+  "status": "draft",
+  "business_goal": "",
+  "content_game": "",
+  "decision_rationale": "",
+  "content_job": "",
+  "primary_metric": "",
+  "measurement_basis": "",
+  "measurement_plan": "",
+  "constraints": "",
+  "next_action": ""
+}

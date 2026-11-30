@@ -12,8 +12,6 @@ Earn curiosity through a specific contrast, deliver the first piece of value qui
 | Rhythm and tone | Build a conversational sentence pattern and let a short beat mark an actual change. |
 | Payoff | Deliver the result, consequence, or useful action the opening owes. Keep the close specific to the material. |
 
-**Weak:** “We ran the drill. Then twenty people went down the corridor. Then we moved the sign.” The chronology never explains the revision.
-
-**Better:** “Twenty people followed the exit sign to a door they couldn’t use. The greenhouse had air and a door they could open. So the next drill sent them there.” The result of the first drill supplies the reason for the second.
+In the Iron Man example, the reactor enters because the builder needs the suit to function. That relationship gives the next fact a job in the story. Use the instructor's context-and-conflict test to find why each beat belongs where it is.
 
 See [sentence-level edits](line-editing.md) and [worked scripts](worked-examples.md) for concrete applications.

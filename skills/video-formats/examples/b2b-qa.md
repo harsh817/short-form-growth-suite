@@ -1,23 +1,10 @@
-# B2B QA services · video formats
+# Course cases for choosing a format
 
-## Vague intake
+| Course example | Decision to learn |
+|---|---|
+| **Lay's chips and a $3,000 coaching program** | Kallaway uses these to explain why brand affinity can help sell a familiar low-cost product, while a coaching buyer often needs evidence of useful judgment. If trust is the immediate goal, identify the beat where the viewer sees the creator's expertise. |
+| **Ava's TOFU/MOFU/BOFU post** | The thumbnail makes it look like a comparison. After watching, Kallaway calls it a breakdown because it explains the parts of the funnel. A three-part visual layout can support an explanation. |
+| **Ava's clone comparisons** | The underlying video contrasts alternatives. Showing cloned versions of the presenter is the flavor. An ordinary phone setup can carry the same comparison if viewers can see the meaningful difference. |
+| **Tax-accounting exercise** | The instructor uses one niche to illustrate all 20 formats. Explaining a proposed tax measure is a breakdown. Addressing a late-fee problem is problem–solution. Asking where the instructor would incorporate is a scenario. Showing a day in a tax accountant's work is a day-in-the-life story. These are structure illustrations, with lead performance untested. |
 
-**Request** — “I want to make a video about AI in QA.”
-
-**Weak** — “Make a five-tool listicle.”
-
-**Better** — “An engineering manager deciding whether to adopt AI-generated tests could use a comparison. A QA lead trying to spot gaps in generated tests could use a walkthrough. Which outcome do you want?”
-
-## Complete brief and choice
-
-The viewer is a QA lead approaching release sign-off who needs to understand how a green refund test missed a downstream failure. The creator has a phone and two printed mock cards showing a successful refund response and a missing ledger row. The evidence is synthetic.
-
-- **Format** — Workflow teardown, a breakdown focused on one failure.
-- **Viewer job** — Understand where the green refund test stopped and what downstream result it missed.
-- **Beat order** — Show success alongside the blank ledger row → trace where the test stopped → show the missing downstream assertion.
-- **Treatment** — Film the two mock cards side by side on a phone. Print a simple mock assertion on the back of one card for the last beat.
-- **Tradeoff** — A tutorial could teach viewers to implement the assertion, with enough setup and steps to reproduce it. The teardown uses the available cards to explain the gap quickly.
-
-If the viewer instead needs to implement the check and the creator can demonstrate it on a reproducible mock workflow, choose the tutorial. Show a failing check, walk through the assertion, and rerun it against restored ledger behavior.
-
-[Machine-readable packet](b2b-qa.json)
+Use the lesson's diagnostic question: what did the video begin with? Then locate the beat where that starting point becomes the promised answer, decision, or result.

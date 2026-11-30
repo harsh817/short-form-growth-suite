@@ -10,13 +10,39 @@ Treat the idea as one part of a video alongside the format, hook, script, and vi
 
 ## Mine and shortlist when requested
 
-Start with the closest evidence of audience interest. Look at the creator's validated winners first, then validated short-form outliers in the niche, then proven examples from other media. Category news and research tools, ordinary short-form posts, and original ideas from observation or experience can also supply candidates. Label where each seed came from and the limits of its performance evidence. A reference's performance tells you about audience interest. Support for the claim comes from relevant facts, examples, or a demonstration.
+Use the supplied shortlist, current channel evidence, or records from Outlier Research. Move down this order when stronger sources leave too few relevant candidates.
 
-For a fuller mining pass, group relevant references into topic buckets, then extract specific, source-linked seeds. For a full pass, aim for five to seven topic buckets and roughly 10–20 seeds. For a quick brainstorm or a supplied seed, work at the requested scale. Shortlist only seeds that fit the viewer, offer useful substance, and have a perspective worth hearing. Record which candidate wins, why, and what each runner-up would need.
+| Source | What it can support |
+|---|---|
+| Validated winners from this channel | Signs of interest from the creator's own audience. Use available conversions, follows, or views in light of the channel goal. |
+| Validated short-form winners in the niche | Interest in a close short-form example. Keep the supplied performance label and fit assessment. |
+| Strong examples from other media | Interest in the subject on that medium. The short-form execution still needs testing. |
+| Category news, publications, and search | A timely source of possible seeds. Verify claims at their source. |
+| Ordinary short-form posts | A chance to improve a premise or treatment. |
+| Original observations or experiences | A fresh seed supported by what the creator can demonstrate. Prior audience response may be unavailable. |
+
+Performance evidence informs audience interest. The new idea needs facts, a specific example, reasoning, or a demonstration to support its own claim.
+
+### Full shortlist worksheet
+
+1. **Interest topics.** Scan up to the instructor's 100-post target for a full pass. Give each reference one primary topic, retain its original link or record ID, merge overlapping labels, and remove topics that miss the intended viewer. Aim for five to seven relevant, recurring buckets and state the coverage if the accessible sample is smaller.
+2. **Specific seeds.** Reopen references inside the chosen buckets. Write one premise per candidate with the source or an original label. Keep it when it serves an identifiable viewer pain or desire, supports useful substance, and can carry a distinct perspective from this creator. Genuine interest or surprise helps choose among viable seeds. Defer an otherwise relevant seed when the creator has no useful angle. Aim for roughly 10–20 seeds for a full shortlist.
+3. **Prioritize the eligible seeds.** Consider time-sensitive opportunities first, then close follow-ups to owned winners, the strongest relevant external evidence, and the strongest useful original take. Use this as a loose ordering. Note why the chosen seed wins and what a runner-up would need. Keep evidence for audience interest separate from proof for the premise.
+
+For a quick shortlist, use the same screening at the requested scale. When the user brings a seed, test that seed directly. See the [instructor’s screening examples](../examples/baking.md).
 
 ## Develop the selected seed
 
-1. State the central angle. Where it helps, name the viewer's likely expectation and the supportable observation that changes it.
-2. Gather the substance: relevant sourced facts, your interpretation labeled as such, and the examples that make it clear. Use two or three strong facts when the claim needs research. If the material is illustrative or simulated, say so and limit the claim accordingly.
-3. Name the anchor visual or concrete example. Say what it shows and how the viewer should use the takeaway. Keep completed observations separate from proposed demonstrations or pickups.
-4. Recheck the promise using the [readiness checks](../SKILL.md#readiness). Give the next action if an essential decision or proof is still missing.
+Choose what makes it worth watching. For usefulness, name a non-obvious action the viewer can take soon. For interestingness, state the likely expectation, what changes it, and what makes the contrast believable. The instructor tests intrigue, shock, perceived deep value, emotional transfer, and an impulse to engage. Pick the primary reaction the material can earn. A desired outcome, an unanswered question, or an avoidable loss can make it matter. Treat the instructor's novelty and speed-to-action questions as editorial prompts.
+
+Use this short pre-script research brief for the selected idea.
+
+| Field | What to record |
+|---|---|
+| **Seed and source references** | One-line seed and locator for the originating reference, or an original label. Note any audience-interest evidence and its limits. |
+| **Hero angle** | One central point you can defend. Name the expectation it changes or the decision it improves. If the angle is unclear, research first and return to it. |
+| **Facts** | Two or three strong facts with sources when the claim needs research. State what each establishes. Treat AI output and unverified source-video claims as leads. An observed demonstration can carry a bounded claim. |
+| **Interpretation and examples** | Label your take separately. Use a case, scenario, analogy, or example only when it makes the point clearer. Label simulations and keep the takeaway within what they show. |
+| **Anchor visual and payoff** | Name the visual or concrete example that makes the point clear. Record its source, what it shows, its availability, and the approved format beat it supports when applicable. State the exact viewer payoff and separate first-frame assets from proposed pickups. |
+
+Read the brief through the [editorial checks](quality-checks.md) before handing it to Hooks. The [course research cases](../examples/second-niche.md) show what to keep as a lead and what can support a claim.

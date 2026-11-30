@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "kind": "channel-strategy",
+  "subject_id": "qa-services",
+  "mode": "simulation",
+  "status": "ready",
+  "business_goal": "Earn qualified enquiries for release assurance services.",
+  "content_game": "authority-building",
+  "decision_rationale": "Buyers must trust the practitioner with a high-stakes release. Explanatory products would fit if the business sold a tool whose use buyers needed to understand.",
+  "content_job": "Teach one practical release decision using anonymized cases.",
+  "measurement_basis": "direct",
+  "measurement_plan": "Count tagged-link enquiries that meet the CRM qualification criteria within 30 days of the attributed visit.",
+  "constraints": "One case per week, with permission to use anonymized examples."
+}

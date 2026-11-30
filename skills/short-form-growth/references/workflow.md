@@ -22,7 +22,7 @@ Prefer starting with the live default. Create a fresh project with init --mode s
 
 ## Normal progression
 
-1. Setup. Establish audience, content job, meaningful outcome, channel, capacity, profile, proof, and measurement. A single useful channel and one clear success measure are sufficient to start.
+1. Setup. Use the [strategy handoff](channel-intake.md#strategy-before-positioning) to establish or reuse the objective, content job, and measurement. Then use Positioning to establish audience, promise, channel, capacity, profile, and proof.
 2. Reference research. Begin with five channels and three practicable reference formats. Put weak or missing metric evidence in the evidence limits section.
 3. First reps. R001–R003 each run creative → recording → edit. Save one review and improvement for each rep. Use the same setup when feasible. Practice publishing is optional and outside the tracked practice stages. If a user authorizes it, use the publishing handoff and log the result.
 4. First batch. Register batch-001 after practice reflection. The default is ten. Choose a smaller batch when requested or needed for capacity and record how it affects the planned test. Fill and complete the plan before producing its registered IDs. Each video runs creative → recording → edit → publish. The batch review opens after all publish handoffs. Capture metrics at the agreed age and explicitly handle unavailable or insufficient samples in the review. A missing publication blocks the standard full-batch review. Label a review of a partial cohort and leave the full-batch task open.

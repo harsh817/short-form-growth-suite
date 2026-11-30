@@ -1,4 +1,4 @@
 interface:
-  display_name: "Video Growth"
-  short_description: "Choose a focused audience growth experiment."
-  default_prompt: "Use $video-growth on my channel. Here are the goal, available results, and current profile. Diagnose the slowdown and give me one test or measurement."
+  display_name: "Video Growth Diagnosis"
+  short_description: "Choose one measured audience-growth test."
+  default_prompt: "Use $video-growth on my channel. Here are the goal, comparable results, and profile. Diagnose the slowdown and give me one test or measurement."

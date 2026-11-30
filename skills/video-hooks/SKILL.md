@@ -7,10 +7,12 @@ description: Write, diagnose, or revise the spoken line, first visual, and on-sc
 
 Choose the clearest opening the body can fulfill. Route premise development to $video-ideas and full narration to $video-scriptwriting.
 
-1. Answer direct questions first. For an opening, start with the audience, premise, body payoff, and footage or proof available upfront. An existing hook, format, and references are optional. In a channel project, read its AGENTS.md, idea.json when present, and relevant records for the video ID.
-2. Check readiness below. Ask one question about the gap most likely to change the opening. If the premise is open, show how two plausible payoffs would change the opening and ask which the creator can deliver. If the visual is the only gap, suggest a feasible pickup or a supported alternative.
-3. Diagnose the first failure that changes what the viewer understands. Start with the promise the body can support, then inspect the first visual, spoken context, and on-screen text together. Fix wording when the subject is unclear, replace irrelevant imagery when the layers disagree, or hold the key shot longer when it disappears before viewers can read it. Find the strongest truthful contrast or ask a precise question the body can answer. See the [selection method and worked examples](references/method.md).
-4. Compare candidates using the readiness checks. Choose the clearest passing opening for this viewer with the available footage. If two approaches are close, recommend one and keep the other as a test variant with the same body and payoff. Deliver the [handoff](references/input-output.md).
+**Clarify at any stage.** Use the available brief and evidence. If a missing or conflicting fact could materially change the promise, proof, or opening design, ask one focused question when you find it. Keep the affected opening provisional and continue independent work. If resolving it changes the premise, send that decision back to Idea Developer.
+
+1. **Start with payoff and assets.** Answer direct questions first. Read the [Idea Developer handoff](references/input-output.md), evidence limits, and available first-frame material. In a project, read its AGENTS.md and relevant records for the video ID. Reuse exact approved words within their recorded scope.
+2. **Orient the viewer and choose the turn.** Name the subject and why this viewer cares in the first beat. Use [stated or implied contrast](references/method.md#choose-the-opening) when the material supports it. Otherwise use a direct promise or precise question. If the premise is open, show how two plausible payoffs would change the opening and ask which the creator can deliver.
+3. **Build or diagnose the opening.** Align spoken words, first visual, title, and optional sound. Fix the first layer that blocks comprehension. Make the subject explicit, replace conflicting imagery, or hold a relevant shot long enough to read it. Suggest a feasible pickup if an asset is missing. Use the [course cases](references/method.md#worked-examples) and [hook library](references/hook-library.md).
+4. **Check playback and proof.** Choose the clearest supported opening. Apply the [playback review](references/quality-checks.md) and identify the body beat that answers the opening with the retained proof. When approaches are close, keep one alternative with the same body and payoff in the readable brief. Deliver the [handoff](references/input-output.md) and end an opening-only request there.
 
 ## Readiness
 
@@ -21,6 +23,25 @@ Choose the clearest opening the body can fulfill. Route premise development to $
 | Shootable first frame | What footage, result, or action can you show at phone size in the first frame? |
 | Supported claim | What will the body show or explain to make the promise believable? |
 
-Check the exact opening on mute (visual and text), audio-only (spoken line and sound), and together. The viewer should understand the subject and want the same question answered in each mode. Inspect supplied footage when accessible. With a written brief, check the proposed design and state any pickup or playback check still needed.
+For each playback mode, record the topic and question a cold viewer would take away. Inspect accessible footage on mute, audio-only, and together. With a written description, label the expected read and any playback still needed. Keep an affected opening provisional when a material check or asset remains pending. Record approval and its scope separately.
 
 Use `draft` for a specific opening awaiting a material check and `needs_input` when the creator must resolve a choice or supply indispensable material. Give a concrete next action. Use the [prompt shortcuts](assets/prompts.md) to start or review an opening.
+
+
+## Termination contract
+
+From the skill directory, validate the selected opening against the idea when an idea packet is supplied.
+
+```text
+python scripts/check_handoff.py "<hooks.json>" --kind hooks --require-ready --upstream "<idea.json>"
+```
+
+For a standalone opening, omit the upstream argument and mark linkage unverified. Exit 0 checks readiness and structure. With the upstream argument it also checks video ID, execution mode, idea ID, upstream readiness, and proof IDs. Apply the [editorial checks](references/quality-checks.md). Correct any failure or keep the affected handoff provisional and name the next action.
+
+| Fixture | Expected result |
+|---|---|
+| [Indian HR hook](examples/hr-hook.json) with [Idea](examples/hr-idea.json) | Exit 0 with upstream |
+| [Standalone QA hook](examples/b2b-qa.json) | Exit 0 |
+| [Hook missing first visual](examples/invalid-hook-missing-visual.json) | Exit 1 with `hooks.visual_hook requires a nonempty string.` |
+
+See the [HR rehearsal](examples/hr-hook.md) for editorial checks and late changes.

@@ -1,26 +1,37 @@
 ---
 name: video-ideas
-description: Develop, compare, or validate short-form video premises. Use to turn rough topics, observations, or candidate ideas into a specific viewer payoff supported by material the creator can show or explain.
+description: Develop, compare, or validate a short-form premise, payoff, and supporting proof. Use for develop-idea and idea-only requests.
 ---
 
 # Video Ideas
 
-Choose a promise the video can deliver. For finding reference videos use $video-outlier-research. For opening wording use $video-hooks. For full narration use $video-scriptwriting.
+Choose a payoff the material can earn. Route structure selection or revision to $video-formats. Route reference discovery to $video-outlier-research, opening copy to $video-hooks, and full narration to $video-scriptwriting.
 
-1. Answer direct questions first. Start from any supplied topic, problem, premise, or evidence. For a channel project, read its AGENTS.md and relevant records and use its video ID. A channel project is optional.
-2. Use the readiness checks below. When brainstorming is requested, offer a small set of distinct directions and say what each needs. When a pick depends on missing information, show how the gap changes the idea and ask one focused question. Use `needs_input` when the creator must decide or supply missing material and `draft` when a specific idea can be proposed pending validation. Give an actionable next step.
-3. Compare viable ideas by the usefulness of their payoff, distinctness of the angle, and strength of the supporting substance. Use relevant past performance to break close ties. If the evidence only supports a smaller promise, narrow it and check it again. Use the [mining and development method](references/method.md) when the user wants a shortlist or deeper research.
-4. Apply the [handoff contract](references/input-output.md). Return one selected premise with its substance, payoff, and supporting material. A hook writer should be able to promise exactly what this video delivers using the supplied example, result, or proof. Name the anchor visual when the payoff depends on what viewers see.
+**Clarify at any stage.** Use supplied evidence first. If a missing or conflicting fact could change the premise, payoff, or proof, ask one focused question and keep that part provisional. Continue independent work and reserve stated defaults for reversible, low-impact choices.
+
+1. **Start with the viewer's job.** Answer direct questions first. Reuse the saved channel brief, viewer's situation, evidence, video ID, and [approved format](references/input-output.md#when-a-format-has-been-selected) when available. State which problem or desired result the topic serves.
+2. **Screen the topic and seed.** Separate the broad topic from the one-line premise. Use the [mining and shortlist method](references/method.md#mine-and-shortlist-when-requested) to group references, screen seeds for fit and a distinct useful perspective, and prioritize qualifying picks. Use the branch that matches the request. A shortlist can end at specific seeds and what each needs.
+3. **Develop one hero angle.** Say what the viewer expects, what the material can show or explain, and why it matters. Pick a primary reaction or action the idea can earn. Use the [pre-script research brief](references/method.md#develop-the-selected-seed) to separate evidence, interpretation, examples, and anchor visuals.
+4. **Verify the payoff and hand off.** Name the decisive proof beat when a format is approved. If a late gap changes the payoff or proof, hold the affected handoff and ask one focused question. If the format cannot carry what the material supports, preserve the approved choice, identify the failed beat, and return the conflict to Format Designer. Use the [handoff contract](references/input-output.md) for the exact payoff, evidence IDs and limits, and available first-frame material. Save only the selected idea. Use `draft` or `needs_input` with a next action when a material issue remains open. End an ideas-only request at the handoff.
 
 ## Readiness
 
-Use what the creator already supplied. Ask only about the gap most likely to change the idea.
-
-| Check | Question when unresolved |
+| Idea check | Ask if unresolved |
 |---|---|
-| One viewer in a recognizable moment | Who would care about this today, and what are they trying to do? |
-| One specific premise | What's the one example, finding, or angle the video will explore? |
-| One useful payoff | What should the viewer understand, decide, or do after watching? |
+| One viewer in a recognizable moment | What are they trying to do? |
+| One specific premise and payoff | What should they understand, decide, or do after watching? |
+| Viewer value and distinct angle | What useful action or believable surprise does the idea earn, and what can this creator contribute? |
 | Substance that earns the promise | What can you actually show or explain that supports it? |
+| Fit with approved format, when supplied | Which beat carries the decisive proof, and can it be shown with the available setup? |
 
-See [baking intake](examples/baking.md) for a broad topic and [phone photography](examples/second-niche.md) for comparing ideas and scoping a claim. Use the [prompt shortcuts](assets/prompts.md) to start or review an idea.
+## Termination contract
+
+For a saved ready idea packet, run the command from the skill directory with the actual packet path.
+
+```text
+python scripts/check_handoff.py "<idea-packet>" --kind ideas --require-ready
+```
+
+When the idea uses a Format packet, append `--upstream "<format.json>"` to check the same video ID, mode, and upstream readiness. Exit 0 confirms structure and the requested linkage. Apply the [editorial checks](references/quality-checks.md) to the brief before handoff. Correct a nonzero result before marking the packet ready. If a material requirement is still open, record the next action and keep the affected handoff provisional.
+
+See [course teaching cases](examples/b2b-qa.md), [fixture expectations](references/input-output.md#verification-fixtures), the [simulated Indian HR regression handoff](examples/hr-idea.md), and [prompt shortcuts](assets/prompts.md).

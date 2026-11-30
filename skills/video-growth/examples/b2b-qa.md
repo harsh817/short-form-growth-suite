@@ -1,3 +1,3 @@
 # Worked growth examples
 
-See the [worked examples](../references/method.md#worked-examples) and [cooking-channel example](second-niche.md). The legacy packet remains available for v1 regression checks.
+See the [course examples](second-niche.md) for decision guidance and the [cooking-channel simulation](growth-cooking.md) for the missing-attribution fallback. The B2B packet exercises the v1 verifier.

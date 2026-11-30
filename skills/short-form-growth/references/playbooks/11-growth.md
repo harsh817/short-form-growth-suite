@@ -1,3 +1,3 @@
 # growth
 
-Use the [specialist instructions](../specialists/video-growth/SKILL.md) and follow their intake, method and readiness checks.
+Use [Growth Diagnosis](../specialists/video-growth/SKILL.md). Supply the Analytics review and available stage data, then apply its readiness checks.

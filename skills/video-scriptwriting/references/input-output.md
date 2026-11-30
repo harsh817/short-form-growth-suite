@@ -20,10 +20,4 @@ Include version 1, kind scriptwriting, subject_id, mode (live or simulation), an
 
 Start the first timeline entry with its timing followed by a colon and the exact selected spoken line. For example, `0–5 s: Why does the suit move when he flexes?` Visual and text directions can follow. Preserve the selected visual and text in editorial review.
 
-Validate a saved packet with:
-
-```powershell
-python scripts/check_handoff.py "<packet-path>" --kind scriptwriting --require-ready
-```
-
-Run from the installed skill folder or use an absolute script path. Add --upstream <idea.json> --upstream <hooks.json> to enforce the selected idea and hook IDs and required proof. For full chain verification, validate the hook against the idea first. Apply the editorial checks to the substance and report missing facts. The validator checks structure and linked IDs.
+Use the [termination contract](../SKILL.md#termination-contract) to check the v1 packet. Apply the editorial checks to the body, including the proof and payoff. Hook Writer owns the selected opening. Record the scope of approval and ask before changing its approved words or promise. A new hook ID requires rechecking the script before recording.

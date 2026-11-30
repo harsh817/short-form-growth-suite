@@ -1,9 +1,17 @@
-# Consumer education · comparison or tutorial
+# Course cases for scouting and repeatable batches
 
-**Brief** — A beginner cook needs to choose between two pans for cooking an egg. The creator can film overhead with a phone and has both pans, eggs, and a stove.
+## First reps
 
-**Weak** — “Use a tutorial because overhead filming is good for cooking.”
+| Course observation | Format and feasibility |
+|---|---|
+| **Jayden Lee's 30-day hypothetical** asks what he'd do with 30 days to turn social attention into a business. | Scenario. The constraint sets up a proposed plan. Kallaway considers the phone-on-tripod execution easy to make. |
+| **Faceless case study with pottery footage** explains techniques behind a reported success. | Case study. Kallaway saves it and notes the source footage and editing it needs. He skips a second faceless pick that would repeat too much of the first execution. |
+| **In-car post about falling views** | Kallaway considers it a breakdown or problem–solution. The car is the treatment. Decide between the formats by checking whether the clip primarily explains distribution or solves a specific viewer problem. |
 
-**Better** — Choose an A/B comparison. Cook one egg in each pan with the same oil amount and comparable heat, show how easily each releases and what the cleanup looks like, then explain who would prefer each pan based on the demonstration. Film the pans in the same overhead framing. The two trials are an illustration of this setup.
+The lesson's selection shows why you keep looking beyond the first ranked results. Check the structure and the setup before counting a reference toward the three-rep set. The lesson's reported performance does not supply reproducible baselines.
 
-A tutorial becomes the better choice if the viewer already owns one pan and wants to learn how to keep eggs from sticking. Keep the overhead treatment and change the beats to show the target result, then demonstrate preheating, oil, and the release cue in order.
+## Format study and batch
+
+Kallaway isolates Ava's account and reviews eight ranked posts. He classifies four as A/B or A/B/C comparisons and one each as a ranking, origin story, breakdown, and listicle. **Four of eight** describes his review of that account. Use the broader sample to see whether the result recurs among other close creators. Record the source and beat for each classification.
+
+In the batch-planning demo, **three breakdowns, three listicles, and four day-in-the-life videos** illustrate a ten-video test with repeated structures. Choose the three from the current audience, evidence, and capacity. Report a shortfall when a format has fewer than three distinct relevant references.

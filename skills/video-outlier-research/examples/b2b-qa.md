@@ -1,20 +1,13 @@
-# B2B QA services · video outlier research
+# Course cases for discovery and evidence
 
-## Guiding vague requests
+| Instructor's example | Decision to copy |
+|---|---|
+| The full authority statement produced narrow suggestions. Kallaway shortened it to **social media marketing**. | Change the query to get better candidates. Keep screening against business owners who need help making marketing content. |
+| Kallaway uses **Ava**, a personal-brand-launch creator, for similar-account discovery. In a separate pass he opens **The Social Pear** before including it and recognizes **Viral Video Club** from his manual list. | Expand from an anchor and verify suggested profiles before including them. Manual, bulk, and suggested accounts pass the same screen. |
+| The **Entrepreneur Marketing** watchlist finishes with 16 channels. The instructor contrasts niche creators with an established account such as **Alex Hormozi**. | Prioritize relevant creators whose reach makes unusual performance easier to interpret. Size is guidance. Keep a relevant smaller list when further matches fail the viewer screen. |
 
-| User says | Weak response | Better response |
-|---|---|---|
-| “Find me viral QA videos.” | “Here are the most viewed videos tagged QA.” | “A release-sign-off walkthrough and a beginner automation tutorial could both perform well. Which viewer are you trying to reach?” |
-| “This got 250,000 views. Is it an outlier?” | “Yes, 250,000 is viral.” | “If comparable posts from that creator average 50,000 at a similar age, that’s 5×. I’d check the comparison first. If the counts are inaccessible, we can still assess the opening as creative inspiration.” |
+## Read the numbers
 
-## Classification check
-
-The creator wants to reach QA leads deciding whether to ship and can show mock results on two printed cards. These are independent simulation scenarios. In each quantified case, the list supplies the full baseline for the example.
-
-| Candidate | Comparison | Label and takeaway |
-|---|---|---|
-| **QA1** · Refund API passes, ledger entry missing. 250,000 views at day 7. | Same creator and platform, comparable short-form posts at day 7: 40,000, 50,000, 60,000. Mean 50,000. | **Direct · Measured outlier · 5×.** Open on the API status and the missing ledger row side by side. |
-| **QA2** · Teardown of a missing order confirmation. 200,000 views at day 7. | Same creator and platform, comparable short-form posts at day 7: 40,000, 50,000, 60,000. Mean 50,000. | **Direct · Measured reference · 4×.** Circle one empty cell before explaining what the workflow missed. |
-| **QA3** · New testers' guide to choosing automation tools. High view count. | Candidate age and comparable posts unknown. | **Near miss.** Exclude from this shortlist because it serves a different viewer and decision. |
-
-Organic status is unverified for the simulation. Each useful pick has a specific action the creator can test with a phone. The [v1 campaign packet](b2b-qa.json) uses the B2B rehearsal’s existing median baseline for T01, an explicitly chosen alternative to the default mean.
+- The instructor illustrates the default threshold with **250,000 views ÷ 50,000 average views = 5×**. He illustrates relative ranking with **100,000 ÷ 10,000 = 10×**, using a rolling three-month average in that demo. These are arithmetic illustrations. For a measured label, retrieve the actual comparable post counts and ages, exclude the candidate, and show the calculation.
+- He uses a **2% engagement screen** during discovery and points to a high-view **ManyChat** partner post that he judged to be boosted. Record the instructor's suspicion as such. A low rate can prompt inspection. It cannot establish promotion or exclude the possibility of it when the rate is higher.
+- If the tool shows a score and the comparison inputs are missing, keep the score as a lead. If you can identify a useful technique from the post, pass it as creative inspiration with the performance gap stated.

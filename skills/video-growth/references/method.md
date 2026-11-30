@@ -2,7 +2,7 @@
 
 ## Locate the slowdown
 
-Compare the same platform and similar time windows, audience, offer, and distribution. Use raw counts and explicit denominators. Compare each observed transition with its channel baseline. Establish whether attention leads to the intended outcome before increasing exposure.
+Compare the same platform and similar periods or post ages, audience, offer, distribution, and attribution. Use raw counts and explicit denominators. For a tracked business offer, check conversions or revenue per view before increasing qualified exposure. For an audience goal, test how many relevant people see the work and how many choose to follow.
 
 | Evidence | Likely stage and next action |
 |---|---|
@@ -12,15 +12,31 @@ Compare the same platform and similar time windows, audience, offer, and distrib
 | Relevant visits hold but attributable follows per visit fall | Follow conversion. Check whether the profile and content promise give a reason to return. Test one bio line, follow prompt, or series change. |
 | Attributed offer visits hold but completion falls over a comparable mature window | Downstream offer friction. Send the observed counts, period, and possible change in traffic mix to $video-funnels. |
 
-Viewers may follow directly from a post. Use follows per profile visit as a transition rate only when follows can be linked to those visits. With aggregate data, call the ratio a proxy and state its limits. Comments and viewer samples can suggest audience fit. Unknown audience fit and absent tracking stay unknown. When profile visits and attribution are unavailable, distinguish fewer visits from weaker follow-through and ask for the breakdown only if it is accessible. Otherwise give one feasible check and say which part remains unresolved.
+Viewers can follow or take the CTA directly from a post. Use follows per profile visit as a transition rate only when follows can be linked to those visits. Compare direct actions separately when source data allows. With aggregate data, label the proxy and name what it cannot establish. Comments or samples may suggest audience fit. State the measurement basis before estimating target share, and keep unknown counts separate from measured zeroes. When a stage lacks data, name the nearest plausible alternatives and choose one check that would separate them. If neither can be measured, report the observable change and the unresolved stage.
 
 ## Choose one growth lever
 
-**Follower conversion.** Increase value density, ask for the follow after giving value, name who the content is for, make the next relevant video easy to find, stay on a consistent topic for the intended viewer, or use relevant collaborations and credible proof. These are options for a measured bottleneck. The content-minutes framework is a reason to test connected viewing.
+Use one option from the stage supported by the evidence.
 
-**On-target reach.** Test one of the example levers: more sustainable volume, better video quality, a broader topic within the target audience, useful comment discussion, refreshing a proven winner, or using winners to guide related posts. Verify the available surfaces and audience fit when that tactic is relevant.
+| Follower conversion or profile discovery | When to test it |
+|---|---|
+| More useful information in the same time | The viewer has little reason to expect another useful video. |
+| A follow prompt after giving value | The current prompt comes before the viewer sees the benefit. |
+| A short reminder of who the video helps | Relevant viewers may miss that the channel serves them. |
+| Clear profile covers or a connected episode | Interested viewers struggle to find the next relevant video. The instructor uses connected viewing to explain how familiarity can build. |
+| Several videos on one consistent topic | The audience cannot tell what they would get by following. |
+| A relevant collaboration or credible proof | There is a specific trust gap or a partner who reaches the intended viewer. Track any change in reach separately. |
 
-**Useful comments.** Reply with useful information or gather ideas from real audience questions. For discovery, contribute a substantive point to a small number of relevant creators' conversations. Relevant timing can help. Replies and comment likes are evidence of engagement and can be tracked separately from follows or revenue. Get authorization before sending external replies.
+| On-target reach | When to test it |
+|---|---|
+| More sustainable volume | Qualified reach per post and quality hold, and capacity allows more reps. |
+| Better execution or value | The idea serves the audience and a specific weakness is visible in the content. |
+| A broader topic within the same audience | The current topic is too narrow to capture more of the intended viewer pool. |
+| Useful discussion | A relevant question can prompt an informative exchange. |
+| Refresh a past winner | A proven post has plateaued and a supported refresh or repost fits the platform. Check the available feature when it matters. |
+| Make a related post from a winner | Comparable internal results show a combination worth carrying forward. |
+
+**Useful comments.** On your own videos, answer a real question, add information, or ask a useful follow-up. This can reveal unmet needs. On a larger relevant creator's post, contribute a substantive point to test discovery. Timing can help people see it. Comment likes establish engagement. Attribute profile visits or follows before crediting growth. Get authorization before sending external replies.
 
 ## Make the test executable
 
@@ -30,6 +46,4 @@ Name one change or measurement action, the closest comparable baseline, held con
 
 | Source | Decision to apply |
 |---|---|
-| **Lawnmower seller.** The example contrasts people with lawns and apartment residents with no lawn. | Check audience fit before calling a rise in views progress for the seller. |
-| **Follow CTA.** The instructor warns against asking for a follow at the opening before delivering value. | Move the follow prompt later as a single test. If viewers already visit but struggle to find related videos, test discovery on the profile instead. |
-| **Comments strategy.** The instructor recommends adding a useful point in a relevant conversation. Being early alone is insufficient. | Test relevant discovery or learn from actual questions. Comment likes alone cannot establish follower or revenue growth. |
+| **[Lawnmower, follow prompt, connected videos, and useful comments](../examples/second-niche.md)** | Use the instructor's examples to select what to measure or change. |

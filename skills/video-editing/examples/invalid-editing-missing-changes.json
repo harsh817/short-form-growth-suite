@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "kind": "editing",
+  "subject_id": "V004",
+  "mode": "simulation",
+  "status": "ready",
+  "mode_of_work": "Plan",
+  "asset_state": "Reviewed picture available. Audio playback pending.",
+  "acceptance": "Proof and captions are readable together at phone size."
+}

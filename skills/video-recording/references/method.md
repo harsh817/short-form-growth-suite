@@ -1,5 +1,18 @@
 # Recording
 
+## Choose what the layout requires
+
+Start with what must remain visible in the intended cut. Confirm a layout decision when a change would require different framing or capture.
+
+| Intended layout | Capture decision |
+|---|---|
+| Fixed presenter or set | Mount the camera, set the eyeline, and leave space for titles and proof. Portrait works for a vertical-only layout. Use enough width for a split-screen or comparison when the edit calls for it, then test the final crop. |
+| Two clones | Lock the camera, exposure, and background. Mark both positions and film each separately, keeping movement clear of the split. Check that both halves fit the intended delivery frame. |
+| Green screen | Light the subject, keep both shoulders in frame, and maintain separation from the background. Test the cutout. |
+| Faceless | Capture the view that makes the action or proof legible. If narration is needed, record a separate clear voiceover and label its beat or take. |
+| In-world | Capture the action through its result. Record speech with the video when it happens live. For a narrated sequence, plan the visual coverage first and record voiceover later. |
+| Slides or stop motion | Preserve readable source images or a stable capture frame. Check that the sequence shows the change the script needs. |
+
 ## Pick must-have shots
 
 ```mermaid
@@ -16,20 +29,26 @@ flowchart TD
 
 One shot may cover several beats. Group must-have shots by setup where practical. Protect the irreversible action or result, along with intelligible speech when needed. Add coverage only if the editor needs it to make the transition or see a detail. Extra angles and decorative footage can wait.
 
-- **Frame for the layout.** Choose orientation, subject position, and space for text before shooting. Keep proof readable at phone size and clear of likely overlays. Use a close-up or screen capture when the evidence is too dense for the main frame.
-- **Play back a short test.** Check required speech for intelligibility, clipping, and room noise. Check focus, framing, exposure, and whether the proof reads. Fix sound before spending time on visual polish.
-- **Record usable takes.** Speak in complete thoughts or one line at a time. Finish the line clearly and leave room before and after it for a cut. Hold a key action through its result. Keep separately recorded audio with the corresponding video and identify how they match.
+## Test, then record
+
+1. Set the simplest repeatable setup that can capture the proof. Check power, storage, mount, framing, focus, and audio input. Window light or one consistent key light can be enough. Use a close-up or screen capture when the main frame cannot show the decisive detail legibly.
+2. Record one representative line or action. Listen for complete and intelligible speech, clipping, distant sound, room echo, plosives, and noise. Fix the problem you can hear or measure. Rerecord and listen again. Check focus, framing, exposure, and proof readability on the intended screen.
+3. Record one line or complete thought at a time. Finish each sentence cleanly and leave short holds before and after it. Keep eyeline and gesture position consistent across parts of a sentence. A practiced teleprompter can save time when delivery remains natural through the last word. Retake a mumbled or clipped line before moving on.
+4. Hold the essential action through its result. Capture optional angles after the proof and required speech are covered. Keep linked audio with the video. Label separate camera and microphone files by take and capture a shared sync cue where practical.
 
 ## Review raw footage
 
-- Inspect the actual media to the extent available. State what you inspected and how. Metadata can establish duration and track presence. Frames can establish visible contents at their sampled times. Check playback or audio where needed before judging continuity or speech.
-- Name preferred takes and their source ranges. Match them to script beats. Flag screen details that are obscured, too brief, or unusable, as well as any sensitive material visible in the shot. Add project Path lines only for files known to exist.
+- Inspect the actual media to the extent available. State which files, tracks, and ranges you inspected and how. Metadata can establish duration and track presence. Report sampled frames as observations at their sample times. Use playback to confirm the hold, continuity, and intelligible speech when needed. Keep creator descriptions and measurements distinct from what you watched or heard.
+- Name preferred takes and confirmed usable source ranges. Match them to script beats. For separate audio, confirm the link using a shared clap, matching scratch track, or another content cue. Matching lengths or filenames can suggest candidates. Label an unresolved match and ask for the take mapping or a shared reference when it blocks the edit.
+- Flag obscured or unreadable details, unusable audio, and sensitive material visible in the shot. Add project Path lines only for files known to exist.
 - For a missing beat, name the shot or line, how to frame it, what must remain visible or audible, and where it goes. If a file is inaccessible, name it and request the smallest useful upload or access change. Use the [readiness checks](../SKILL.md#readiness) to distinguish a ready shoot plan from footage ready for editing.
 
 ## Worked examples
 
 | Source | What to apply |
 |---|---|
-| **Phone setup and coverage.** Use a simple setup. Switch references if an essential shot is too difficult to reproduce. In the included iced-latte tutorial, the presenter trims a long recording to useful motion and brings the finished latte forward. | Assign a purpose to the finished shot and key action. Choose a reference and shots feasible for the session. |
-| **Clean delivery.** Kallaway records one line at a time and holds before moving on. He warns that freestyling from bullets can lead to rambling. The audio lesson flags a distant mic and room echo. | Play back a test before the full recording. Fix unclear speech and capture usable handles before optional takes. |
-| **Matching audio.** The recording demo puts separate camera and microphone files together for syncing. Provide one file when the clean audio is already linked. | Tell the editor which takes and audio belong together and which files are still pending. |
+| **Phone and window-light setup.** Kallaway starts with a phone and available light, then judges the recorded test. | Choose the simplest setup that captures intelligible speech and visible proof. Upgrade only where the test exposes a limitation. |
+| **Locked camera for clones.** The two takes are recorded on different sides of the same frame. | Keep the setup and background stable. Check both positions in the final crop. |
+| **Reading one line at a time.** Kallaway holds his hand position when splitting a long sentence across takes. | Protect a clear ending and repeat the same hand position and eyeline across the cut. |
+| **Iced-latte tutorial.** The presenter finds useful motion when the beans start moving and moves the finished drink forward. | Capture the decisive action and its result. See the [latte case](../examples/second-niche.md). |
+| **Separate camera and microphone files.** Kallaway keeps both in one folder for the editor to sync. The assignment allows one file when the usable audio is already linked. | Preserve original takes. Identify paired filenames and the sync cue or state what remains unresolved. |

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "kind": "outlier-research",
+  "subject_id": "indian-hr-rehearsal",
+  "mode": "simulation",
+  "status": "ready",
+  "cohort": "Three comparable seven-day posts from the same simulated Instagram creator, excluding HR-A.",
+  "observation": "HR-A logged 250,000 views at day seven in the mock snapshot.",
+  "baseline": "Arithmetic mean of HR-A1, HR-A2, HR-A3: 40,000, 50,000, 60,000 = 50,000. HR-A: 250,000 / 50,000 = 5×.",
+  "pattern": "Open on one source-backed transfer decision and the practical check for HR using a narrator and a readable source card.",
+  "evidence_limit": "Simulated social metrics. Organic status unverified. Three relevant creators found against a target of five. Only one of three first-rep reference slots has a measured outlier."
+}

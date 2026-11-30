@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "kind": "formats",
+  "subject_id": "V004",
+  "mode": "simulation",
+  "status": "ready",
+  "format": "Workflow teardown",
+  "viewer_job": "Understand why a green refund test missed a downstream result",
+  "treatment": "Two printed mock cards filmed with a phone, with the mock assertion on the back of one card",
+  "tradeoff": "A tutorial would teach implementation and would need a reproducible workflow. The two cards make the gap visible with the available setup."
+}

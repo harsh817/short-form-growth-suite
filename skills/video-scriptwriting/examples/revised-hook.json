@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "kind": "hooks",
+  "subject_id": "V004",
+  "mode": "simulation",
+  "status": "ready",
+  "idea_id": "I004-01",
+  "hook_id": "H004-01-revised",
+  "spoken_hook": "The refund was marked successful. So why is the ledger blank?",
+  "visual_hook": "Open on a synthetic Refund API success tile beside a blank Ledger row",
+  "text_hook": "Green test. Missing ledger entry.",
+  "promise": "Show which downstream check the green test missed",
+  "proof_use": "Show proof-refund-card at phone size, then trace the boundary",
+  "evidence_ids": [
+    "proof-refund-card"
+  ]
+}

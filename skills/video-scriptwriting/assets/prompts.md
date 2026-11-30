@@ -5,3 +5,5 @@
 - **Full script package** — Start with the clean spoken script. Then give me the brief with the benchmark and its fit, all 11 Lego bricks, and the timed visual handoff. Preserve my approved hook where the evidence supports it.
 - **Line edit** — Tighten [script] one sentence at a time. Mark what each rehook changes, swap vague terms for concrete words and give the final beat room to land.
 - **Continue a project** — Use $video-scriptwriting with [channel and video ID]. Read the approved idea and hook, carry the IDs and relevant proof forward, and prepare the recording handoff.
+
+- **Write from an approved opening** — Use $video-scriptwriting to write-script with my approved opening and selected premise. Keep the approved words exact and show where the body delivers the promise.

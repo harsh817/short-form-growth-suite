@@ -9,10 +9,50 @@ ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ".short-form-suite.json"
 CHAIN_EXAMPLES = {"ideas": "idea", "hooks": "hook", "scriptwriting": "script"}
 WRITING_ARCHIVE = {"references/source-guide.md", "references/source/module-09-full-text.txt"}
+FORMATS_FALLBACK = {
+    "references/specialists/video-formats/" + relative for relative in (
+        "SKILL.md", "agents/openai.yaml", "assets/handoff.json", "assets/prompts.md",
+        "examples/b2b-qa.json", "examples/b2b-qa.md", "examples/second-niche.md",
+        "references/contracts.json", "references/input-output.md", "references/method.md",
+        "references/quality-checks.md", "scripts/check_handoff.py",
+    )
+}
+ANALYTICS_GROWTH_DUPLICATES = {
+    "assets/growth-handoff.json",
+    "examples/growth-b2b-qa.json",
+    "examples/growth-b2b-qa.md",
+    "examples/growth-cooking.md",
+    "examples/invalid-growth-missing-measure.json",
+    "references/growth-handoff.md",
+    "references/growth-method.md",
+}
+IDEAS_FORMAT_DUPLICATES = {
+    "references/format-selection.md",
+    "assets/format-handoff.json",
+    "examples/format-b2b-qa.json",
+    "examples/format-b2b-qa.md",
+    "examples/format-pans.md",
+    "examples/invalid-format-missing-beat-order.json",
+}
+WRITER_HOOK_DUPLICATES = {
+    "references/opening-design.md",
+    "references/opening-handoff.md",
+    "references/hook-library.md",
+    "assets/hook-handoff.json",
+    "examples/opening-b2b-qa.md",
+    "examples/opening-second-niche.md",
+    "examples/invalid-hook-missing-visual.json",
+}
 RETIRED = {
-    "video-scriptwriting": WRITING_ARCHIVE,
+    "video-analytics": ANALYTICS_GROWTH_DUPLICATES,
+    "video-ideas": IDEAS_FORMAT_DUPLICATES,
+    "video-scriptwriting": WRITING_ARCHIVE | WRITER_HOOK_DUPLICATES,
     "short-form-growth": {"references/course-index.md"} |
-    {name.replace("references/", "references/scriptwriting/", 1) for name in WRITING_ARCHIVE},
+    {f"references/specialists/video-analytics/{name}" for name in ANALYTICS_GROWTH_DUPLICATES} |
+    {f"references/specialists/video-ideas/{name}" for name in IDEAS_FORMAT_DUPLICATES} |
+    {f"references/specialists/video-scriptwriting/{name}" for name in WRITER_HOOK_DUPLICATES} |
+    {name.replace("references/", "references/scriptwriting/", 1)
+     for name in WRITING_ARCHIVE | WRITER_HOOK_DUPLICATES if name.startswith("references/")},
 }
 
 
@@ -91,8 +131,8 @@ def plan(root: Path, staging: Path, names: list[str]) -> dict[str, dict[str, Pat
                                 for relative, path in files(case).items()})
         else:
             kind = name.removeprefix("video-")
-            scoped = {"version": registry["version"],
-                      "contracts": scope(registry["contracts"], kind)}
+            contracts = scope(registry["contracts"], kind)
+            scoped = {"version": registry["version"], "contracts": contracts}
             contract = staging / f"{kind}.json"
             contract.write_text(json.dumps(scoped, indent=2) + "\n", encoding="utf-8")
             package["references/contracts.json"] = contract
@@ -103,6 +143,26 @@ def plan(root: Path, staging: Path, names: list[str]) -> dict[str, dict[str, Pat
                     root / "examples/b2b-qa-services/creative-chain" / packet
                 )
         packages[name] = package
+        if name in ("short-form-growth", "video-scriptwriting"):
+            prefix = "references/specialists/video-scriptwriting/" if name == "short-form-growth" else ""
+            for stage in ("idea", "hook"):
+                package[f"{prefix}examples/{stage}-b2b-qa.json"] = (
+                    root / f"examples/b2b-qa-services/creative-chain/{stage}.json"
+                )
+        if name in ("short-form-growth", "video-outlier-research"):
+            prefix = "references/specialists/video-outlier-research/" if name == "short-form-growth" else ""
+            package[f"{prefix}examples/hr-positioning.json"] = (
+                root / "skills/video-positioning/examples/hr-positioning.json"
+            )
+        if name in ("short-form-growth", "video-ideas"):
+            prefix = "references/specialists/video-ideas/" if name == "short-form-growth" else ""
+            package[f"{prefix}examples/hr-format.json"] = (
+                root / "skills/video-formats/examples/hr-format.json"
+            )
+        if name in ("short-form-growth", "video-hooks"):
+            prefix = "references/specialists/video-hooks/" if name == "short-form-growth" else ""
+            for filename in ("hr-idea.json", "hr-source-card.md"):
+                package[f"{prefix}examples/{filename}"] = root / "skills/video-ideas/examples" / filename
     return packages
 
 

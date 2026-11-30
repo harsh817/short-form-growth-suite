@@ -1,9 +1,12 @@
-# Desk comedy with mismatched view counts
+# Course cases for screening references
 
-**Brief** — A solo creator makes office comedy for remote workers using a phone and desk props. A supplied mock reference opens on a blank sticky note. The hand lifts it to reveal that the punch line is written on the monitor underneath.
+In the first-rep demo the instructor inspects ranked posts one by one. The reported rankings in the demo are observations from the lesson. The underlying comparable post records are unavailable here.
 
-**Supplied evidence** — The mock reference recorded 250,000 views at seven days. Three other posts by the same creator on the same platform show 40,000, 50,000, and 60,000 views at six months. Seven-day comparison counts are unavailable.
+| Instructor's example | What the agent should learn |
+|---|---|
+| **Faceless pottery case study.** A voiceover explains pattern interruption and curiosity loops using pottery footage. Kallaway saves it as a candidate and notes the editing and footage it needs. | Record the segment that demonstrates the technique and the asset it depends on. If the creator cannot source or create suitable footage, disclose that constraint before passing the reference as feasible. |
+| **Second faceless breakdown.** Kallaway skips it despite its high reported views because it is too similar to his first selection. | Set aside duplicates when the task needs distinct structures. Explain which format or filming treatment would repeat. |
+| **Jayden Lee’s tripod scenario.** The opening imagines what the creator would do with 30 days to turn an audience into a business. | Identify the scenario in the opening. Adapt the hypothetical setup to a decision the intended viewer faces. The filming dependency is a presenter and a stable phone shot. |
+| **In-car explanation.** The educator discusses falling views and distribution. Kallaway considers it a breakdown or problem–solution filmed in a car. | Record the simple filming treatment separately from the underlying structure. If the excerpt supports two possible labels, preserve that uncertainty for Format Designer. |
 
-**Weak conclusion** — “It's 5× above average, so copy the sticky-note hook.” The calculation mixes observation ages.
-
-**Usable handoff** — **Direct · Creative inspiration.** The prop reveal suits solo office comedy. Test hiding a short payoff under a familiar desk object and uncovering it in one movement. The supplied mock reference is the source for the technique. The older counts leave the performance comparison unresolved, so omit the ratio. If the user needs verified outliers, seek comparable seven-day counts and keep this item outside that shortlist.
+When you can only view part of a post, pass the inspected beat and the technique it establishes. Keep claims about the rest of the structure pending until you can inspect it.
